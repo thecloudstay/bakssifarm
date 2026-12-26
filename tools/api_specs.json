@@ -21,7 +21,7 @@
     "http://www.nfqs.go.kr/hpmg/front/api/exam_export_api.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3033757",
@@ -38,7 +38,7 @@
    "names": []
   },
   "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3034938",
@@ -88,7 +88,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141226000000000174_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3055523",
@@ -115,7 +115,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151204000000000316_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3055528",
@@ -174,68 +174,6 @@
    "scheme": "https",
    "ops": [
     {
-     "path": "/openapi/service/plntQrantStats/importStats",
-     "sum": "수입식물검역통계",
-     "params": [
-      {
-       "name": "fromYYYYMM",
-       "req": false,
-       "desc": "조회기간년월",
-       "sample": "201409"
-      },
-      {
-       "name": "toYYYYMM",
-       "req": false,
-       "desc": "조회기간년월",
-       "sample": "201410"
-      },
-      {
-       "name": "nationCode",
-       "req": false,
-       "desc": "국가코드",
-       "sample": "402"
-      },
-      {
-       "name": "plantCode",
-       "req": false,
-       "desc": "식물코드",
-       "sample": "11110162"
-      },
-      {
-       "name": "numOfRows",
-       "req": false,
-       "desc": "한 페이지 결과 수",
-       "sample": "10"
-      },
-      {
-       "name": "pageNo",
-       "req": false,
-       "desc": "페이지 번호",
-       "sample": "1"
-      }
-     ],
-     "props": {
-      "resultCode": "결과코드",
-      "resultMsg": "결과메세지",
-      "numOfRows": "한 페이지 결과 수",
-      "pageNo": "페이지 번호",
-      "totalCount": "전체 결과 수",
-      "yyyymm": "년월",
-      "plantNm": "식물명",
-      "insCnt": "수입건수",
-      "insQty": "수입수량",
-      "qunNm": "단위명",
-      "natNm": "국가명",
-      "matNm": "수송구분명",
-      "hsCd": "HS 코드",
-      "antCnt": "소독건수",
-      "antQty": "소독수량",
-      "wasCnt": "폐기건수",
-      "wasQty": "폐기수량"
-     },
-     "full": "http://openapi.pqis.go.kr/openapi/service/plntQrantStats/importStats"
-    },
-    {
      "path": "/openapi/service/plntQrantStats/exportStats",
      "sum": "수출식물검역통계",
      "params": [
@@ -292,6 +230,41 @@
      "full": "http://openapi.pqis.go.kr/openapi/service/plntQrantStats/exportStats"
     },
     {
+     "path": "/openapi/service/plntQrantStats/plantCode",
+     "sum": "식물코드",
+     "params": [
+      {
+       "name": "plantName",
+       "req": false,
+       "desc": "식물명",
+       "sample": "히카마종자"
+      },
+      {
+       "name": "numOfRows",
+       "req": false,
+       "desc": "한 페이지 결과 수",
+       "sample": "10"
+      },
+      {
+       "name": "pageNo",
+       "req": false,
+       "desc": "페이지 번호",
+       "sample": "1"
+      }
+     ],
+     "props": {
+      "resultCode": "결과코드",
+      "resultMsg": "결과메세지",
+      "numOfRows": "한 페이지 결과 수",
+      "pageNo": "페이지 번호",
+      "totalCount": "전체 결과 수",
+      "plantCode": "식물코드",
+      "plantKorName": "한글 식물명",
+      "plantEngName": "영문 식물명"
+     },
+     "full": "http://openapi.pqis.go.kr/openapi/service/plntQrantStats/plantCode"
+    },
+    {
      "path": "/openapi/service/plntQrantStats/nationCode",
      "sum": "국가코드",
      "params": [
@@ -330,7 +303,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15000577",
@@ -384,6 +357,7 @@
     "unit"
    ]
   },
+  "detail_err": "Remote end closed connection without response",
   "spec": {
    "host": "data.ekape.or.kr",
    "scheme": "https",
@@ -439,68 +413,6 @@
       "unit": "단위"
      },
      "full": "http://data.ekape.or.kr/openapi-data/service/user/grade/LPStock"
-    },
-    {
-     "path": "/openapi-data/service/user/grade/consumerPriceDaily",
-     "sum": "일자별 축산물소비자가격 정보",
-     "params": [
-      {
-       "name": "serviceKey",
-       "req": false,
-       "desc": "서비스 인증키",
-       "sample": "필"
-      },
-      {
-       "name": "standYmd",
-       "req": false,
-       "desc": "기준일자",
-       "sample": "20220630"
-      },
-      {
-       "name": "judgeKind",
-       "req": false,
-       "desc": "축종코드",
-       "sample": "4301"
-      },
-      {
-       "name": "itemCd",
-       "req": false,
-       "desc": "품목코드",
-       "sample": "21"
-      }
-     ],
-     "props": {
-      "resultCode": "결과코드",
-      "resultMsg": "결과메시지",
-      "standYmd": "날짜구분(날짜/평년)",
-      "grdNm": "구분명(등급/원산지)",
-      "judgeKindNm": "축종명",
-      "judgeKind": "축종코드",
-      "itemNm": "품목명",
-      "itemCd": "품목코드",
-      "ntslPrc": "평균가격",
-      "maxPrc": "최대가격",
-      "minPrc": "최소가격",
-      "regionPrc1": "서울가격",
-      "regionPrc2": "부산가격",
-      "regionPrc3": "대구가격",
-      "regionPrc4": "인천가격",
-      "regionPrc5": "광주가격",
-      "regionPrc6": "대전가격",
-      "regionPrc7": "울산가격",
-      "regionPrc8": "세종가격",
-      "regionPrc9": "경기가격",
-      "regionPrc10": "강원가격",
-      "regionPrc11": "충북가격",
-      "regionPrc12": "충남가격",
-      "regionPrc13": "전북가격",
-      "regionPrc14": "전남가격",
-      "regionPrc15": "경북가격",
-      "regionPrc16": "경남가격",
-      "regionPrc17": "제주가격",
-      "unit": "단위"
-     },
-     "full": "http://data.ekape.or.kr/openapi-data/service/user/grade/consumerPriceDaily"
     },
     {
      "path": "/openapi-data/service/user/grade/consumerPriceMonth",
@@ -674,8 +586,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15001668",
@@ -699,7 +610,7 @@
     "http://www.nfqs.go.kr/hpmg/front/api/ice_io.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15008409",
@@ -726,7 +637,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20150827000000000225_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15009422",
@@ -750,7 +661,7 @@
     "http://www.nfqs.go.kr/hpmg/front/api/smp_ra_api.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15028139",
@@ -857,7 +768,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15028143",
@@ -963,8 +874,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15029181",
@@ -980,18 +890,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20151117000000000538",
-  "link_pk": "15109236",
-  "ext_hint": {
-   "grids": [
-    "Grid_20151127000000000313_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20151127000000000313_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151127000000000313_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "{'publicDataDetailPk': 'uddi:8831087b-a055-442e-981d-fae4c799e028', 'linkUrl': None, 'status': True}",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15029182",
@@ -1018,7 +918,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151128000000000315_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15033708",
@@ -1037,7 +937,7 @@
   "external": "https://marineweather.nmpnt.go.kr/serviceReq/serviceOpenApiIntro.do",
   "link_pk": "15033708",
   "ext_err": "<urlopen error timed out>",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15038992",
@@ -1059,7 +959,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15043939",
@@ -1224,7 +1124,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15050553",
@@ -1241,7 +1141,7 @@
    "names": []
   },
   "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15050565",
@@ -1268,7 +1168,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141119000000000068_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15052495",
@@ -1295,7 +1195,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141119000000000062_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056511",
@@ -1344,74 +1244,8 @@
     "zip"
    ]
   },
-  "spec": {
-   "host": "apis.data.go.kr",
-   "scheme": "https",
-   "ops": [
-    {
-     "path": "/1192000/select0020List/getselect0020List",
-     "sum": "수협 산지조합 위판장 정보 조회",
-     "params": [
-      {
-       "name": "serviceKey",
-       "req": true,
-       "desc": "인증키",
-       "sample": "-"
-      },
-      {
-       "name": "numOfRows",
-       "req": true,
-       "desc": "표시건수",
-       "sample": "10"
-      },
-      {
-       "name": "pageNo",
-       "req": true,
-       "desc": "페이지번호",
-       "sample": "1"
-      },
-      {
-       "name": "type",
-       "req": false,
-       "desc": "구분",
-       "sample": "xml"
-      },
-      {
-       "name": "csmtmktCode",
-       "req": false,
-       "desc": "위판장코드",
-       "sample": "344001"
-      },
-      {
-       "name": "csmtmktNm",
-       "req": false,
-       "desc": "위판장명",
-       "sample": "본점"
-      }
-     ],
-     "props": {
-      "resultCode": "결과코드",
-      "resultMsg": "결과메세지",
-      "numOfRows": "한 페이지 결과 수",
-      "pageNo": "페이지 번호",
-      "totalCount": "전체 결과 수",
-      "mxtrCode": "조합코드",
-      "mxtrNm": "조합명",
-      "csmtmktCode": "위판장코드",
-      "csmtmktNm": "위판장명",
-      "administzoneCode": "행정구역코드",
-      "zip": "우편번호",
-      "addr": "사업장주소",
-      "telNo": "전화번호",
-      "fxNum": "팩스번호",
-      "hmpgAdres": "홈페이지주소"
-     },
-     "full": "https://apis.data.go.kr/1192000/select0020List/getselect0020List"
-    }
-   ],
-   "from": "detail"
-  },
-  "fetched": "2026-12-19"
+  "detail_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056545",
@@ -1430,7 +1264,7 @@
   "external": "http://www.khoa.go.kr/oceanmap/main.do",
   "link_pk": "15056545",
   "ext_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056550",
@@ -1498,110 +1332,8 @@
     "year"
    ]
   },
-  "spec": {
-   "host": "apis.data.go.kr",
-   "scheme": "https",
-   "ops": [
-    {
-     "path": "/1480523/AqfmService/getAqfmInfo",
-     "sum": "양식계 정보조회",
-     "params": [
-      {
-       "name": "numOfRows",
-       "req": false,
-       "desc": "한 페이지 결과 수",
-       "sample": "10"
-      },
-      {
-       "name": "pageNo",
-       "req": false,
-       "desc": "페이지 번호",
-       "sample": "1"
-      },
-      {
-       "name": "resultType",
-       "req": false,
-       "desc": "결과형식",
-       "sample": "xml"
-      },
-      {
-       "name": "startYear",
-       "req": false,
-       "desc": "검색시작년도",
-       "sample": "2012"
-      },
-      {
-       "name": "endYear",
-       "req": false,
-       "desc": "검색종료년도",
-       "sample": "2014"
-      },
-      {
-       "name": "adivi_cd",
-       "req": false,
-       "desc": "행정구역코드",
-       "sample": "3017012200"
-      },
-      {
-       "name": "city_nm",
-       "req": false,
-       "desc": "시도 명",
-       "sample": "대전광역시"
-      },
-      {
-       "name": "citicoungu_nm",
-       "req": false,
-       "desc": "시군구 명",
-       "sample": "서구"
-      },
-      {
-       "name": "adivi_doung_nm",
-       "req": false,
-       "desc": "읍면동 명",
-       "sample": "오동"
-      },
-      {
-       "name": "adivi_ni_nm",
-       "req": false,
-       "desc": "리 명",
-       "sample": "옵션"
-      }
-     ],
-     "props": {
-      "resultCode": "결과코드",
-      "resultMsg": "결과메시지",
-      "num": "순번",
-      "year": "년도",
-      "cityNm": "시도",
-      "citicounguNm": "시군구",
-      "adiviDoungNm": "읍면동",
-      "adiviNiNm": "리",
-      "adiviCd": "행정구역코드",
-      "totalBizCnt": "총계업소수",
-      "totalFacilArea": "총계시설면적(m2)",
-      "totalFeedUseCnt": "총계사료사용량(kg/월)",
-      "cageBizCnt": "가두리업소수",
-      "cageFacilArea": "가두리시설면적(m2)",
-      "cageFeedUseCnt": "가두리사료사용량(kg/월)",
-      "rwtBizCnt": "유수식업소수",
-      "rwtFacilArea": "유수식시설면적(m2)",
-      "rwtFeedUseCnt": "유수식사료사용량(kg/월)",
-      "dffBizCnt": "도전양식업소수",
-      "dffFacilArea": "도전양식시설면적(m2)",
-      "dffFeedUseCnt": "도전양식사료사용량(kg/월)",
-      "ewtBizCnt": "지수식업소수",
-      "ewtFacilArea": "지수식시설면적(m2)",
-      "ewtFeedUseCnt": "지수식사료사용량(kg/월)",
-      "numOfRows": "한 페이지 결과 수",
-      "pageNo": "페이지 번호",
-      "totalCount": "전체 결과 수"
-     },
-     "full": "https://apis.data.go.kr/1480523/AqfmService/getAqfmInfo"
-    }
-   ],
-   "from": "detail"
-  },
-  "fetched": "2026-12-19"
+  "detail_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056556",
@@ -1728,7 +1460,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056599",
@@ -1750,7 +1482,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056608",
@@ -1769,7 +1501,8 @@
   "external": "http://www.vworld.kr/dev/v4dv_2ddataguide2_s002.do?svcIde=um000",
   "link_pk": "15056608",
   "ext_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15056666",
@@ -1788,7 +1521,7 @@
   "external": "http://www.khoa.go.kr/oceanmap/main.do",
   "link_pk": "15056666",
   "ext_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056719",
@@ -1807,7 +1540,7 @@
   "external": "http://www.khoa.go.kr/oceanmap/main.do",
   "link_pk": "15056719",
   "ext_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056723",
@@ -1823,18 +1556,8 @@
    "urls": [],
    "names": []
   },
-  "external": "http://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20151028000000000494&filter_ty=O&getBack=&sort_id=&s_data_nm=&instt_id=&cl_code=&shareYn=",
-  "link_pk": "15056723",
-  "ext_hint": {
-   "grids": [
-    "Grid_20151028000000000247_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20151028000000000247_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151028000000000247_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056724",
@@ -1937,7 +1660,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056733",
@@ -2055,7 +1778,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056813",
@@ -2077,7 +1800,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056856",
@@ -2240,7 +1963,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056874",
@@ -2347,7 +2070,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056898",
@@ -2402,6 +2125,7 @@
     "vaccineLastinjectionYmd"
    ]
   },
+  "detail_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
   "spec": {
    "host": "data.ekape.or.kr",
    "scheme": "https",
@@ -2449,40 +2173,11 @@
       "flatEartagNo": "재귀표번호"
      },
      "full": "http://data.ekape.or.kr/openapi-data/service/user/mtrace/breeding/cattle"
-    },
-    {
-     "path": "/openapi-data/service/user/mtrace/breeding/cattleMove",
-     "sum": "소 이동정보",
-     "params": [
-      {
-       "name": "cattleNo",
-       "req": false,
-       "desc": "개체식별번호",
-       "sample": "410002046636437"
-      },
-      {
-       "name": "serviceKey",
-       "req": false,
-       "desc": "서비스키",
-       "sample": "-"
-      }
-     ],
-     "props": {
-      "cattleNo": "개체식별번호",
-      "farmerNm": "소유자",
-      "movePlace": "신고구분",
-      "moveYmd": "년월일",
-      "farmAddr": "사육지",
-      "resultCode": "결과코드",
-      "resultMsg": "결과메시지"
-     },
-     "full": "http://data.ekape.or.kr/openapi-data/service/user/mtrace/breeding/cattleMove"
     }
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056992",
@@ -2509,7 +2204,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151214000000000337_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057101",
@@ -2560,6 +2255,39 @@
    "scheme": "https",
    "ops": [
     {
+     "path": "/openapi-data/service/user/grade/confirm/issueNo",
+     "sum": "소,돼지 등급판정확인서 발급번호정보",
+     "params": [
+      {
+       "name": "animalNo",
+       "req": false,
+       "desc": "소돼지이력번호",
+       "sample": "160053500174"
+      },
+      {
+       "name": "serviceKey",
+       "req": false,
+       "desc": "서비스키",
+       "sample": "-"
+      }
+     ],
+     "props": {
+      "animalNo": "이력번호",
+      "judgeKindCd": "축종코드",
+      "judgeKindNm": "가축명",
+      "abattCode": "작업장코드",
+      "abattNm": "작업장명",
+      "abattDate": "도축일자",
+      "judgeDate": "판정일자",
+      "issueDate": "확인서발급일자",
+      "issueNo": "확인서발급번호",
+      "resultCode": "결과코드",
+      "resultMsg": "결과메시지",
+      "judgeSexNm": "성별"
+     },
+     "full": "http://data.ekape.or.kr/openapi-data/service/user/grade/confirm/issueNo"
+    },
+    {
      "path": "/openapi-data/service/user/grade/confirm/cattleLotIssueNo",
      "sum": "소 묶음번호 정보",
      "params": [
@@ -2597,7 +2325,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057221",
@@ -2621,7 +2349,7 @@
     "http://www.nfqs.go.kr/hpmg/front/api/plant_internal.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057367",
@@ -2645,7 +2373,7 @@
     "http://www.nfqs.go.kr/hpmg/front/api/organic_api.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057572",
@@ -2761,7 +2489,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057607",
@@ -2812,86 +2540,8 @@
     "xml"
    ]
   },
-  "spec": {
-   "host": "apis.data.go.kr",
-   "scheme": "https",
-   "ops": [
-    {
-     "path": "/1192000/select0090List/getselect0090List",
-     "sum": "국가별 수산물 수출입 현황 조회",
-     "params": [
-      {
-       "name": "serviceKey",
-       "req": true,
-       "desc": "인증키",
-       "sample": "-"
-      },
-      {
-       "name": "numOfRows",
-       "req": true,
-       "desc": "표시건수",
-       "sample": "10"
-      },
-      {
-       "name": "pageNo",
-       "req": true,
-       "desc": "페이지번호",
-       "sample": "1"
-      },
-      {
-       "name": "type",
-       "req": false,
-       "desc": "구분",
-       "sample": "xml"
-      },
-      {
-       "name": "baseDt",
-       "req": true,
-       "desc": "기준년월",
-       "sample": "202201"
-      },
-      {
-       "name": "nationNm",
-       "req": false,
-       "desc": "국가명",
-       "sample": "일본"
-      },
-      {
-       "name": "imxprtSeNm",
-       "req": false,
-       "desc": "수출입구분명",
-       "sample": "수입"
-      },
-      {
-       "name": "mprcExipitmNm",
-       "req": false,
-       "desc": "수출입품목명",
-       "sample": "클로렐라"
-      }
-     ],
-     "props": {
-      "resultCode": "결과코드",
-      "resultMsg": "결과메세지",
-      "numOfRows": "한 페이지 결과 수",
-      "pageNo": "페이지 수",
-      "totalCount": "데이터 총 개수",
-      "stdYymm": "기준년월",
-      "nationCode": "국가코드",
-      "mprcExipitmCode": "수산물수출입품목코드",
-      "imxprtSeCode": "수출입구분코드",
-      "nationNm": "국가명",
-      "ecoblNm": "경제권명",
-      "mprcExipitmNm": "수산물수출입품목명",
-      "imxprtSeNm": "수출입구분명",
-      "imxprtWt": "수출입중량",
-      "imxprtDollarAmount": "수출입금액"
-     },
-     "full": "https://apis.data.go.kr/1192000/select0090List/getselect0090List"
-    }
-   ],
-   "from": "detail"
-  },
-  "fetched": "2026-12-19"
+  "detail_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057689",
@@ -3076,8 +2726,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-13",
-  "err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057698",
@@ -3104,7 +2753,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20160127000000000341_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057699",
@@ -3170,8 +2819,108 @@
     "year"
    ]
   },
-  "detail_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
-  "fetched": "2026-12-19"
+  "spec": {
+   "host": "apis.data.go.kr",
+   "scheme": "https",
+   "ops": [
+    {
+     "path": "/1480523/StobrService/getStobrInfo",
+     "sum": "축산계 정보조회",
+     "params": [
+      {
+       "name": "numOfRows",
+       "req": false,
+       "desc": "한 페이지 결과 수",
+       "sample": "10"
+      },
+      {
+       "name": "pageNo",
+       "req": false,
+       "desc": "페이지 번호",
+       "sample": "1"
+      },
+      {
+       "name": "resultType",
+       "req": false,
+       "desc": "결과형식",
+       "sample": "xml"
+      },
+      {
+       "name": "startYear",
+       "req": false,
+       "desc": "검색시작년도",
+       "sample": "2012"
+      },
+      {
+       "name": "endYear",
+       "req": false,
+       "desc": "검색종료년도",
+       "sample": "2014"
+      },
+      {
+       "name": "adivi_cd",
+       "req": false,
+       "desc": "행정구역코드",
+       "sample": "3017011700"
+      },
+      {
+       "name": "city_nm",
+       "req": false,
+       "desc": "시도 명",
+       "sample": "대전광역시"
+      },
+      {
+       "name": "citicoungu_nm",
+       "req": false,
+       "desc": "시군구 명",
+       "sample": "서구"
+      },
+      {
+       "name": "adivi_doung_nm",
+       "req": false,
+       "desc": "읍면동 명",
+       "sample": "흑석동"
+      },
+      {
+       "name": "adivi_ni_nm",
+       "req": false,
+       "desc": "리 명",
+       "sample": "옵션"
+      }
+     ],
+     "props": {
+      "resultCode": "결과코드",
+      "resultMsg": "결과메시지",
+      "num": "순번",
+      "year": "년도",
+      "cityNm": "시도",
+      "citicounguNm": "시군구",
+      "adiviDoungNm": "읍면동",
+      "adiviNiNm": "리",
+      "adiviCd": "행정구역코드",
+      "lstockKindNm": "축종",
+      "breeCnt": "사육두수",
+      "farmFamyCnt": "농가수",
+      "courtRuleDiv": "법적규제",
+      "personProcWaste": "가축분뇨 처리방법폐수처리방법",
+      "personProcSoomatt": "가축분뇨 처리방법고형물 처리방법",
+      "personPubProcTp": "가축분뇨 처리방법가축분뇨공공처리시설차집유형",
+      "personPubProcNm": "가축분뇨 처리방법가축분뇨공공처리시설처리시설명",
+      "personPubProcCnt": "가축분뇨 처리방법가축분뇨공공처리시설처리량",
+      "personConsgtTreatRuse": "가축분뇨 처리방법위탁처리량재활용",
+      "personConsgtTreatCnt": "가축분뇨 처리방법위탁처리량가축분뇨처리업",
+      "personGenerWaste": "가축분뇨발생량폐수",
+      "personGenerSoomatt": "가축분뇨발생량고형물",
+      "numOfRows": "한 페이지 결과 수",
+      "pageNo": "페이지 번호",
+      "totalCount": "전체 결과 수"
+     },
+     "full": "https://apis.data.go.kr/1480523/StobrService/getStobrInfo"
+    }
+   ],
+   "from": "detail"
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057808",
@@ -3187,19 +2936,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.nongsaro.go.kr/portal/ps/psn/psnj/openApiLst.ps?menuId=PS65428&pageIndex=1&pageSize=&sLclasCode=&sText=%ED%91%9C%EC%A4%80%EC%82%AC%EB%A3%8C",
-  "link_pk": "15057808",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "http://api.nongsaro.go.kr/sample/ajax/feedSearch/feedSearch.html",
-    "http://api.nongsaro.go.kr/sample/rest/feedSearch/feedSearch.jsp",
-    "http://blog.naver.com/openapi/share",
-    "http://www.nongsaro.go.kr/portal/ps/psn/psnj/OpenApiLst.ps",
-    "https://www.nongsaro.go.kr/portal/apiManual/feedSearch.zip"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057879",
@@ -3215,18 +2953,8 @@
    "urls": [],
    "names": []
   },
-  "external": "http://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20161213000000000668&filter_ty=O&getBack=G&sort_id=&s_data_nm=&instt_id=&cl_code=&shareYn=",
-  "link_pk": "15057879",
-  "ext_hint": {
-   "grids": [
-    "Grid_20161213000000000413_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20161213000000000413_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161213000000000413_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057886",
@@ -3253,8 +2981,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161213000000000408_1/1/5"
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057912",
@@ -3456,7 +3183,8 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15057991",
@@ -3512,79 +3240,8 @@
     "xml"
    ]
   },
-  "spec": {
-   "host": "apis.data.go.kr",
-   "scheme": "https",
-   "ops": [
-    {
-     "path": "/1192000/select0200List/getselect0200List",
-     "sum": "시도별 수산가공품 생산고 조회",
-     "params": [
-      {
-       "name": "serviceKey",
-       "req": true,
-       "desc": "인증키",
-       "sample": "-"
-      },
-      {
-       "name": "numOfRows",
-       "req": true,
-       "desc": "한 페이지 결과 수",
-       "sample": "10"
-      },
-      {
-       "name": "pageNo",
-       "req": true,
-       "desc": "페이지 번호",
-       "sample": "1"
-      },
-      {
-       "name": "type",
-       "req": false,
-       "desc": "구분",
-       "sample": "xml"
-      },
-      {
-       "name": "baseDt",
-       "req": true,
-       "desc": "기준년도",
-       "sample": "2021"
-      },
-      {
-       "name": "cityName",
-       "req": false,
-       "desc": "도시명",
-       "sample": "서울특별시"
-      }
-     ],
-     "props": {
-      "resultCode": "결과코드",
-      "resultMsg": "결과메세지",
-      "numOfRows": "한 페이지 결과 수",
-      "pageNo": "페이지 수",
-      "totalCount": "데이터 총 개수",
-      "name": "시도명",
-      "no1": "냉동품",
-      "no2": "통조림품",
-      "no3": "연제품",
-      "no4": "소건품",
-      "no5": "연건품",
-      "no6": "자건품",
-      "no7": "해조제품",
-      "no8": "한천",
-      "no9": "조미가공품",
-      "no10": "어유분",
-      "no11": "염장품",
-      "no12": "염산품",
-      "no13": "수산피혁품",
-      "no14": "기타"
-     },
-     "full": "https://apis.data.go.kr/1192000/select0200List/getselect0200List"
-    }
-   ],
-   "from": "detail"
-  },
-  "fetched": "2026-12-19"
+  "detail_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058005",
@@ -3606,7 +3263,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058007",
@@ -3737,7 +3394,8 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15058123",
@@ -3867,8 +3525,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058183",
@@ -3892,7 +3549,7 @@
     "http://www.nfqs.go.kr/hpmg/front/api/plant_foreign.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058246",
@@ -3914,7 +3571,8 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15058281",
@@ -3938,7 +3596,7 @@
     "http://www.nfqs.go.kr/hpmg/front/api/geocert_api.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058314",
@@ -3960,7 +3618,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058324",
@@ -3987,7 +3645,8 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20160127000000000343_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15058568",
@@ -4014,7 +3673,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161216000000000428_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058595",
@@ -4041,7 +3700,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151028000000000249_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058693",
@@ -4065,7 +3724,7 @@
     "http://www.nfqs.go.kr/hpmg/front/api/quality_api.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058724",
@@ -4083,11 +3742,8 @@
   },
   "external": "http://www.khoa.go.kr/oceanmap/main.do",
   "link_pk": "15058724",
-  "ext_hint": {
-   "grids": [],
-   "apis": []
-  },
-  "fetched": "2026-12-19"
+  "ext_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058822",
@@ -4707,7 +4363,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058871",
@@ -4725,11 +4381,8 @@
   },
   "external": "http://www.khoa.go.kr/oceanmap/main.do",
   "link_pk": "15058871",
-  "ext_hint": {
-   "grids": [],
-   "apis": []
-  },
-  "fetched": "2026-12-19"
+  "ext_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058886",
@@ -4751,7 +4404,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058923",
@@ -4935,7 +4588,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058980",
@@ -5031,7 +4684,8 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15059077",
@@ -5129,7 +4783,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059210",
@@ -5254,7 +4908,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059251",
@@ -5390,7 +5044,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059302",
@@ -5421,7 +5075,7 @@
    ]
   },
   "detail_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059314",
@@ -5437,18 +5091,8 @@
    "urls": [],
    "names": []
   },
-  "external": "http://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20161216000000000673&filter_ty=O&getBack=G&sort_id=&s_da",
-  "link_pk": "15059314",
-  "ext_hint": {
-   "grids": [
-    "Grid_20161216000000000423_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20161216000000000423_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161216000000000423_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059357",
@@ -5464,13 +5108,8 @@
    "urls": [],
    "names": []
   },
-  "external": "http://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20161213000000000660&filter_ty=O&getBack=&sort_id=&s_data_nm=&instt_id=&cl_code=&shareYn=",
-  "link_pk": "15059357",
-  "ext_hint": {
-   "grids": [],
-   "apis": []
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059417",
@@ -5648,7 +5287,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059444",
@@ -5783,7 +5422,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059457",
@@ -5805,7 +5444,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059491",
@@ -5832,7 +5471,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151028000000000250_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059494",
@@ -5859,7 +5498,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161213000000000412_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059973",
@@ -5983,7 +5622,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15061340",
@@ -6212,7 +5851,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15061948",
@@ -6239,7 +5878,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20200713000000000605_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15062666",
@@ -6255,18 +5894,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://ecvam.neins.go.kr/api/apiWrite.do",
-  "link_pk": "15062666",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "https://api.vworld.kr/req/address",
-    "https://api.vworld.kr/req/data",
-    "https://api.vworld.kr/req/search",
-    "https://fonts.googleapis.com/css"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15062667",
@@ -6293,8 +5922,7 @@
     "https://fonts.googleapis.com/css"
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15063093",
@@ -6321,7 +5949,7 @@
     "https://fonts.googleapis.com/css"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064109",
@@ -6348,7 +5976,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/muckBulletinBoard.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064785",
@@ -6375,7 +6003,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064786",
@@ -6391,18 +6019,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?menu_grp=MENU_GRP31&menu_no=656&show_cnt=10&start_idx=1&svc_no=I1350&svc_type_cd=A",
-  "link_pk": "15064786",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "http://openapi.foodsafetykorea.go.kr/api/",
-    "http://openapi.foodsafetykorea.go.kr/api/keyId/serviceId/dataType/startIdx/endIdx",
-    "http://openapi.foodsafetykorea.go.kr/api/sample/I1350/xml/1/5",
-    "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064840",
@@ -6430,7 +6048,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064844",
@@ -6458,7 +6076,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064940",
@@ -6474,19 +6092,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?menu_grp=MENU_GRP31&menu_no=656&show_cnt=10&start_idx=1&svc_no=I1940&svc_type_cd=API_TYPE06",
-  "link_pk": "15064940",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "http://openapi.foodsafetykorea.go.kr/api",
-    "http://openapi.foodsafetykorea.go.kr/api/",
-    "http://openapi.foodsafetykorea.go.kr/api/keyId/serviceId/dataType/startIdx/endIdx",
-    "http://openapi.foodsafetykorea.go.kr/api/sample/I1940/xml/1/5",
-    "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15068169",
@@ -6598,7 +6205,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15069189",
@@ -6620,7 +6227,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15073985",
@@ -6985,7 +6592,8 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15074088",
@@ -7093,7 +6701,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15074310",
@@ -7121,7 +6729,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15074326",
@@ -7149,7 +6757,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15074328",
@@ -7177,7 +6785,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075720",
@@ -7272,7 +6880,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075721",
@@ -7367,7 +6975,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075776",
@@ -7420,7 +7028,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075777",
@@ -7546,7 +7154,8 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15075778",
@@ -7682,7 +7291,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075779",
@@ -7764,7 +7373,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075817",
@@ -7853,7 +7462,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075826",
@@ -7942,7 +7551,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075835",
@@ -8031,7 +7640,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075839",
@@ -8120,7 +7729,8 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15075845",
@@ -8243,7 +7853,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076745",
@@ -8367,7 +7977,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076771",
@@ -8492,7 +8102,7 @@
    "from": "detail"
   },
   "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15077051",
@@ -8616,7 +8226,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080637",
@@ -8643,7 +8253,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161206000000000387_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15086484",
@@ -8659,18 +8269,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.nongsaro.go.kr/portal/ps/psn/psnj/openApiLst.ps?menuId=PS65428&pageIndex=1&pageSize=&sLclasCode=&sText=%EC%B6%95%EC%82%B0%ED%99%98%EA%B2%BD%EC%9E%90%EA%B0%80%EC%A7%84%EB%8B%A8",
-  "link_pk": "15086484",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "http://api.nongsaro.go.kr/sample/ajax/stkrsEnvrnJdgmn/stkrsEnvrnJdgmn.html",
-    "http://blog.naver.com/openapi/share",
-    "http://www.nongsaro.go.kr/portal/ps/psn/psnj/OpenApiLst.ps",
-    "https://www.nongsaro.go.kr/portal/apiManual/stkrsEnvrnJdgmn.zip"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15096146",
@@ -8793,7 +8393,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15096171",
@@ -8844,80 +8444,8 @@
     "wholPtCntDnmvl"
    ]
   },
-  "spec": {
-   "host": "apis.data.go.kr",
-   "scheme": "https",
-   "ops": [
-    {
-     "path": "/B551172/Liver09/lvTubercholsisByType",
-     "sum": "간암 라이브러리 환자 결핵 병력 여부",
-     "params": [
-      {
-       "name": "serviceKey",
-       "req": false,
-       "desc": "인증키",
-       "sample": "인증키"
-      },
-      {
-       "name": "type",
-       "req": false,
-       "desc": "데이터 형식",
-       "sample": "xml, json"
-      },
-      {
-       "name": "pageNo",
-       "req": false,
-       "desc": "페이지 수",
-       "sample": "1"
-      },
-      {
-       "name": "numOfRows",
-       "req": false,
-       "desc": "한 페이지 결과 수",
-       "sample": "1"
-      },
-      {
-       "name": "centerNm",
-       "req": false,
-       "desc": "대상 센터 명",
-       "sample": "국립암센터"
-      },
-      {
-       "name": "fromYear",
-       "req": false,
-       "desc": "연도(시작)",
-       "sample": "2010"
-      },
-      {
-       "name": "toYear",
-       "req": false,
-       "desc": "연도(종료)",
-       "sample": "2019"
-      }
-     ],
-     "props": {
-      "resultCode": "결과코드",
-      "resultMsg": "결과메세지",
-      "pageNo": "페이지 수",
-      "numOfRows": "한 페이지 결과 수",
-      "totalCount": "데이터 총 개수",
-      "Items": "목록 리스트",
-      "centerNm": "대상 센터 이름",
-      "critYr": "기준년도",
-      "ptAge": "환자 연령",
-      "ptSexCd": "환자 성별 코드",
-      "statsTrgtNm": "통계 대상 명",
-      "ncsNmvl": "건수 분자 값",
-      "wholNcsDnmvl": "전체 건수 분자 값",
-      "ptCntNmvl": "환자 수 분자 값",
-      "wholPtCntDnmvl": "전체 환자 수 분모 값"
-     },
-     "full": "https://apis.data.go.kr/B551172/Liver09/lvTubercholsisByType"
-    }
-   ],
-   "from": "detail"
-  },
-  "fetched": "2026-12-19"
+  "detail_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15096176",
@@ -9041,7 +8569,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15096373",
@@ -9164,7 +8692,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15097317",
@@ -9204,11 +8732,47 @@
     "serviceKey"
    ]
   },
-  "detail_err": "Remote end closed connection without response",
   "spec": {
    "host": "apis.data.go.kr",
    "scheme": "https",
    "ops": [
+    {
+     "path": "/1192000/apVhdService_FshrsrcPzn/getOpnFshrsrcPznWFS",
+     "sum": "수산자원 보호구역 WFS조회",
+     "params": [
+      {
+       "name": "serviceKey",
+       "req": false,
+       "desc": "서비스키",
+       "sample": "-"
+      },
+      {
+       "name": "bbox",
+       "req": false,
+       "desc": "검색 범위",
+       "sample": "882786.923130391,1588101.14708"
+      },
+      {
+       "name": "maxFeatures",
+       "req": false,
+       "desc": "응답 최대값",
+       "sample": "10"
+      },
+      {
+       "name": "fshrsr_pzn_nm",
+       "req": false,
+       "desc": "수산자원보호구역명",
+       "sample": "영광보전지역"
+      }
+     ],
+     "props": {
+      "fshrsrc_pzn_cd": "수산자원보호구역코드",
+      "fshrsrc_pzn_nm": "수산자원보호구역명",
+      "fshrsrc_pzn_ar": "수산자원보호구역면적",
+      "geom": "공간정보"
+     },
+     "full": "https://apis.data.go.kr/1192000/apVhdService_FshrsrcPzn/getOpnFshrsrcPznWFS"
+    },
     {
      "path": "/1192000/apVhdService_FshrsrcPzn/getOpnFshrsrcPznWMS",
      "sum": "수산자원 보호구역 WMS조회",
@@ -9250,7 +8814,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15097756",
@@ -9382,7 +8946,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15098601",
@@ -9434,7 +8998,8 @@
    ]
   },
   "detail_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15101698",
@@ -9461,7 +9026,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20170111000000000494_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101863",
@@ -9489,7 +9054,7 @@
     "http://www.safemap.go.kr/openapi2/lgdInfo"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101999",
@@ -9575,7 +9140,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102029",
@@ -9621,7 +9186,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102045",
@@ -9656,7 +9221,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102076",
@@ -9712,7 +9277,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15102408",
@@ -9739,7 +9305,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141119000000000025_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102526",
@@ -9755,18 +9321,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20151210000000000570",
-  "link_pk": "15102526",
-  "ext_hint": {
-   "grids": [
-    "Grid_20151210000000000334_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20151210000000000334_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151210000000000334_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102748",
@@ -9793,7 +9349,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220621000000000618_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102749",
@@ -9820,7 +9376,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220621000000000619_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102819",
@@ -9836,8 +9392,18 @@
    "urls": [],
    "names": []
   },
-  "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20220622000000002112",
+  "link_pk": "15102819",
+  "ext_hint": {
+   "grids": [
+    "Grid_20220621000000000616_1"
+   ],
+   "apis": [
+    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20220621000000000616_1/1/5",
+    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220621000000000616_1/1/5"
+   ]
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15103013",
@@ -9853,18 +9419,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20220621000000002111",
-  "link_pk": "15103013",
-  "ext_hint": {
-   "grids": [
-    "Grid_20220621000000000615_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20220621000000000615_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220621000000000615_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15105524",
@@ -9920,7 +9476,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15105538",
@@ -9976,7 +9532,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15106233",
@@ -10055,7 +9611,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109069",
@@ -10082,7 +9638,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220826000000000650_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109070",
@@ -10109,7 +9665,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220824000000000642_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109071",
@@ -10125,8 +9681,18 @@
    "urls": [],
    "names": []
   },
-  "link_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
-  "fetched": "2026-12-19"
+  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20220824000000002330",
+  "link_pk": "15109071",
+  "ext_hint": {
+   "grids": [
+    "Grid_20220824000000000641_1"
+   ],
+   "apis": [
+    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20220824000000000641_1/1/5",
+    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220824000000000641_1/1/5"
+   ]
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109072",
@@ -10153,7 +9719,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220824000000000640_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109073",
@@ -10180,7 +9746,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220823000000000638_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109074",
@@ -10197,7 +9763,8 @@
    "names": []
   },
   "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15109075",
@@ -10224,7 +9791,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220823000000000636_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109076",
@@ -10251,7 +9818,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220823000000000635_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109218",
@@ -10278,7 +9845,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151128000000000315_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109239",
@@ -10305,7 +9872,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151125000000000310_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15111816",
@@ -10321,8 +9888,19 @@
    "urls": [],
    "names": []
   },
-  "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "external": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?menu_grp=MENU_GRP31&menu_no=661&show_cnt=10&start_idx=1&svc_no=I1980",
+  "link_pk": "15111816",
+  "ext_hint": {
+   "grids": [],
+   "apis": [
+    "http://openapi.foodsafetykorea.go.kr/api",
+    "http://openapi.foodsafetykorea.go.kr/api/",
+    "http://openapi.foodsafetykorea.go.kr/api/keyId/serviceId/dataType/startIdx/endIdx",
+    "http://openapi.foodsafetykorea.go.kr/api/sample/I1980/xml/1/5",
+    "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
+   ]
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15111984",
@@ -10376,7 +9954,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15111985",
@@ -10430,7 +10008,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15114407",
@@ -10490,7 +10068,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15115752",
@@ -10514,7 +10092,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/radioactivityLocalReport.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15116918",
@@ -10538,7 +10116,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getFishtraceNewsData.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15118023",
@@ -10554,13 +10132,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://meatwatch.go.kr/cs/wsm/selectWsrvIntrcnHtml.do",
-  "link_pk": "15118023",
-  "ext_hint": {
-   "grids": [],
-   "apis": []
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15121328",
@@ -10582,7 +10155,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15126689",
@@ -10598,8 +10171,29 @@
    "urls": [],
    "names": []
   },
-  "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "external": "https://apihub.kma.go.kr/apiList.do?seqApi=3&seqApiSub=249&apiMov=%ED%95%B4%EC%96%91%20%EC%A2%85%ED%95%A9",
+  "link_pk": "15126689",
+  "ext_hint": {
+   "grids": [],
+   "apis": [
+    "https://apihub.kma.go.kr/api/typ01/url/kma_buoy.php",
+    "https://apihub.kma.go.kr/api/typ01/url/kma_buoy2.php",
+    "https://apihub.kma.go.kr/api/typ01/url/sea_obs.php",
+    "https://apihub.kma.go.kr/api/typ02/openApi/SeaMtlyInfoService/getBuoyLstTbl",
+    "https://apihub.kma.go.kr/api/typ02/openApi/SeaMtlyInfoService/getBuoyMmSumry",
+    "https://apihub.kma.go.kr/api/typ02/openApi/SeaMtlyInfoService/getBuoyMmSumry2",
+    "https://apihub.kma.go.kr/api/typ02/openApi/SeaMtlyInfoService/getDailyBuoy",
+    "https://apihub.kma.go.kr/api/typ02/openApi/SeaMtlyInfoService/getDailyLhaws",
+    "https://apihub.kma.go.kr/api/typ02/openApi/SeaMtlyInfoService/getDailyWaveBuoy",
+    "https://apihub.kma.go.kr/api/typ02/openApi/SeaMtlyInfoService/getLhawsLstTbl",
+    "https://apihub.kma.go.kr/api/typ02/openApi/SeaMtlyInfoService/getLhawsMmSumry",
+    "https://apihub.kma.go.kr/api/typ02/openApi/SeaMtlyInfoService/getLhawsMmSumry2",
+    "https://apihub.kma.go.kr/api/typ02/openApi/SeaMtlyInfoService/getNote",
+    "https://apihub.kma.go.kr/api/typ02/openApi/SeaMtlyInfoService/getObsOpenYear",
+    "https://apihub.kma.go.kr/api/typ02/openApi/SeaMtlyInfoService/getWaveBuoyLstTbl"
+   ]
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15127778",
@@ -10676,7 +10270,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15127779",
@@ -10736,7 +10330,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15127780",
@@ -10818,7 +10412,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15127782",
@@ -10892,7 +10486,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15128096",
@@ -10944,7 +10538,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15129484",
@@ -10971,7 +10565,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151029000000000265_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15130187",
@@ -10995,7 +10589,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/fishHstChcMdApi.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15133583",
@@ -11049,7 +10643,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15133584",
@@ -11091,8 +10685,7 @@
     }
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15133585",
@@ -11140,7 +10733,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15139440",
@@ -11156,15 +10749,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://apihub.kma.go.kr/urlRedirect.do?seqApi=3&seqApiSub=249&apiMov=%ED%95%B4%EC%96%91%20%EC%A2%85%ED%95%A9%20%EA%B4%80%EC%B8%A1%EC%9E%90%EB%A3%8C%20%EC%A1%B0%ED%9A%8C",
-  "link_pk": "15139440",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "https://apihub.kma.go.kr/notice.do"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15139442",
@@ -11188,7 +10774,7 @@
     "https://apihub.kma.go.kr/notice.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15140583",
@@ -11215,7 +10801,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20240625000000000653_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15141806",
@@ -11291,7 +10877,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15141809",
@@ -11387,7 +10973,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15141810",
@@ -11497,7 +11083,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15141818",
@@ -11652,7 +11239,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142145",
@@ -11679,7 +11266,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20250220000000000671_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142447",
@@ -11703,7 +11290,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getHistorySearch.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142448",
@@ -11727,7 +11314,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getItemCodeHistoryNoSearch.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142452",
@@ -11751,7 +11338,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getTermHistoryNoSearch.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142456",
@@ -11775,7 +11362,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getJoinCompanyDetailInfoSearch.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142459",
@@ -11791,15 +11378,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.nfqs.go.kr/hpmg/api/actionApiDetail.do?apiCd=036",
-  "link_pk": "15142459",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "https://www.nfqs.go.kr/hpmg/front/api/getGoodsDetailInfoSearch.do"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142460",
@@ -11823,7 +11403,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getProductInfoListSearch.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142489",
@@ -11889,8 +11469,7 @@
     }
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142495",
@@ -11940,7 +11519,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142506",
@@ -11990,7 +11569,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142507",
@@ -12042,7 +11621,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142508",
@@ -12092,7 +11671,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142509",
@@ -12142,8 +11721,7 @@
     }
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142518",
@@ -12195,7 +11773,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142519",
@@ -12259,7 +11837,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15149541",
@@ -12287,7 +11865,7 @@
     "http://www.safemap.go.kr/openapi2/lgdInfo"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15150280",
@@ -12309,7 +11887,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15150647",
@@ -12331,7 +11909,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15151924",
@@ -12349,8 +11927,11 @@
   },
   "external": "https://www.safetydata.go.kr/disaster-data/view?dataSn=3377",
   "link_pk": "15151924",
-  "ext_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "ext_hint": {
+   "grids": [],
+   "apis": []
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15153249",
@@ -12372,7 +11953,8 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15153301",
@@ -12394,7 +11976,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15154803",
@@ -12532,7 +12114,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15154842",
@@ -12673,8 +12255,7 @@
     }
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15154871",
@@ -12726,11 +12307,11 @@
   "cycle": "일간",
   "traffic": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽",
   "spec": {
-   "host": "apis.data.go.kr/1741000/livestock_retail",
+   "host": "apis.data.go.kr/1741000/livestock_retail_v2",
    "scheme": "https",
    "ops": [
     {
-     "path": "/info",
+     "path": "/info_v2",
      "sum": "식품_축산판매업 데이터 조회",
      "params": [],
      "props": {
@@ -12772,7 +12353,7 @@
      }
     },
     {
-     "path": "/history",
+     "path": "/history_v2",
      "sum": "식품_축산판매업 데이터 이력조회",
      "params": [],
      "props": {
@@ -12780,6 +12361,7 @@
       "numOfRows": "한 페이지 결과 수",
       "pageNo": "페이지번호",
       "totalCount": "응답 데이터의 수",
+      "LAST_MDFCN_PNT": "최종수정시점(YYYYMMDDHHMMSS)",
       "OPN_ATMY_GRP_CD": "개방자치단체코드",
       "MNG_NO": "관리번호",
       "RGHT_MNBD_SN": "권리주체일련번호",
@@ -12808,14 +12390,13 @@
       "TCBIZ_BGNG_YMD": "휴업시작일자(YYYYMMDD)",
       "TCBIZ_END_YMD": "휴업종료일자(YYYYMMDD)",
       "LCTN_ZIP": "소재지우편번호",
-      "LAST_MDFCN_PNT": "최종수정시점(YYYYMMDDHHMMSS)",
       "resultCode": "응답의 결과 코드",
       "resultMsg": "응답의 결과 메세지"
      }
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15154914",
@@ -12947,7 +12528,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15154930",
@@ -13079,7 +12661,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15154952",
@@ -13208,7 +12790,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15154971",
@@ -13337,7 +12919,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15154984",
@@ -13466,7 +13048,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15155089",
@@ -13518,20 +13100,16 @@
   "cycle": "일간",
   "traffic": "개발계정 : 10,000 / 운영계정 : 활용사례 등록시 신청하면 트래픽",
   "spec": {
-   "host": "apis.data.go.kr/1741000/livestock_farming_v2",
+   "host": "apis.data.go.kr/1741000/livestock_farming_v3",
    "scheme": "https",
    "ops": [
     {
-     "path": "/info_v2",
+     "path": "/info_v3",
      "sum": "동물_가축사육업 데이터 조회",
      "params": [],
      "props": {
       "resultCode": "응답의 결과 코드",
       "resultMsg": "응답의 결과 메세지",
-      "dataType": "응답의 데이터 타입",
-      "numOfRows": "한 페이지 결과 수",
-      "pageNo": "페이지번호",
-      "totalCount": "응답 데이터의 수",
       "LAST_MDFCN_PNT": "최종수정시점(YYYYMMDDHHMMSS)",
       "OPN_ATMY_GRP_CD": "개방자치단체코드",
       "MNG_NO": "관리번호",
@@ -13560,20 +13138,20 @@
       "TCBIZ_BGNG_YMD": "휴업시작일자(YYYYMMDD)",
       "TCBIZ_END_YMD": "휴업종료일자(YYYYMMDD)",
       "LCTN_ZIP": "소재지우편번호",
-      "FRMHS_UNQ_NO": "농가고유번호"
+      "FRMHS_UNQ_NO": "농가고유번호",
+      "dataType": "응답의 데이터 타입",
+      "numOfRows": "한 페이지 결과 수",
+      "pageNo": "페이지번호",
+      "totalCount": "응답 데이터의 수"
      }
     },
     {
-     "path": "/history_v2",
+     "path": "/history_v3",
      "sum": "동물_가축사육업 데이터 이력조회",
      "params": [],
      "props": {
       "resultCode": "응답의 결과 코드",
       "resultMsg": "응답의 결과 메세지",
-      "dataType": "응답의 데이터 타입",
-      "numOfRows": "한 페이지 결과 수",
-      "pageNo": "페이지번호",
-      "totalCount": "응답 데이터의 수",
       "LAST_MDFCN_PNT": "최종수정시점(YYYYMMDDHHMMSS)",
       "OPN_ATMY_GRP_CD": "개방자치단체코드",
       "MNG_NO": "관리번호",
@@ -13602,12 +13180,16 @@
       "TCBIZ_BGNG_YMD": "휴업시작일자(YYYYMMDD)",
       "TCBIZ_END_YMD": "휴업종료일자(YYYYMMDD)",
       "LCTN_ZIP": "소재지우편번호",
-      "FRMHS_UNQ_NO": "농가고유번호"
+      "FRMHS_UNQ_NO": "농가고유번호",
+      "dataType": "응답의 데이터 타입",
+      "numOfRows": "한 페이지 결과 수",
+      "pageNo": "페이지번호",
+      "totalCount": "응답 데이터의 수"
      }
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15155097",
@@ -13742,7 +13324,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15155105",
@@ -13880,7 +13462,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15155112",
@@ -14018,7 +13600,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15155118",
@@ -14162,7 +13744,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15155121",
@@ -14303,7 +13885,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15155169",
@@ -14441,7 +14023,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15155272",
@@ -14570,7 +14152,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15155508",
@@ -14638,7 +14220,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15155516",
@@ -14708,7 +14290,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156013",
@@ -14776,7 +14358,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156015",
@@ -14826,7 +14408,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156017",
@@ -14876,7 +14458,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156057",
@@ -14956,7 +14538,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156062",
@@ -15038,7 +14620,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156069",
@@ -15124,7 +14706,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156746",
@@ -15150,7 +14732,7 @@
     "https://www.nifs.go.kr/OpenAPI_xml"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156749",
@@ -15176,7 +14758,7 @@
     "https://www.nifs.go.kr/OpenAPI_xml"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15157584",
@@ -15200,7 +14782,7 @@
     "https://www.hanwooai.co.kr:7080/api/v1/inseminations"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15157585",
@@ -15224,7 +14806,7 @@
     "https://www.hanwooai.co.kr:7080/api/v1/inseminations/weekly"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15160015",
@@ -15316,7 +14898,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15160244",
@@ -15386,7 +14968,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15160412",
@@ -15486,8 +15068,7 @@
     }
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102060",
@@ -15543,7 +15124,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059518",
@@ -16068,7 +15649,8 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15058386",
@@ -16086,7 +15668,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=2XO0Z208BB6LSO00M897638968&infSeq=3&order=&loc=&searchWord=%EA%B0%80%EC%B6%95+%EC%82%AC%EC%9C%A1%EC%97%85%EC%B2%B4+%ED%98%84%ED%99%A9",
   "link_pk": "15058386",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057795",
@@ -16104,7 +15686,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&sortColumn=&sortDirection=&infId=J1LBBNRN7YHWYHXF6GDN26622691&infSeq=3",
   "link_pk": "15057795",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109049",
@@ -16130,7 +15712,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220822000000000623_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057968",
@@ -16248,7 +15830,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109047",
@@ -16274,7 +15856,8 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220817000000000620_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15109237",
@@ -16295,7 +15878,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059024",
@@ -16310,8 +15893,10 @@
    "urls": [],
    "names": []
   },
-  "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?infId=R68S9K7NAOUDND8UN69G27213400&infSeq=2",
+  "link_pk": "15059024",
+  "ext_err": "The read operation timed out",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109048",
@@ -16337,7 +15922,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220818000000000621_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109234",
@@ -16358,8 +15943,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109233",
@@ -16385,7 +15969,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151127000000000311_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109236",
@@ -16411,7 +15995,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151127000000000313_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109050",
@@ -16437,7 +16021,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220822000000000624_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15135883",
@@ -16452,13 +16036,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://smartfarmkorea.net/openApi/openApiList.do?menuId=M11040302",
-  "link_pk": "15135883",
-  "ext_hint": {
-   "grids": [],
-   "apis": []
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15097245",
@@ -16565,8 +16144,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109845",
@@ -16601,7 +16179,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15157657",
@@ -16691,7 +16269,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056913",
@@ -16709,7 +16287,8 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=0F012WV47GW13V992Y4M11634165&infSeq=2&order=&loc=&searchWord=%EC%B6%95%EC%82%B0%EB%AC%BC+%EC%B6%9C%ED%95%98%EC%A0%84+%EC%83%9D%EC%B2%B4+%EC%9E%94%EB%A5%98%EA%B2%80%EC%82%AC+%EC%A7%91%EA%B3%84+%ED%98%84%ED%99%A9",
   "link_pk": "15056913",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15102410",
@@ -16735,7 +16314,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141217000000000089_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109058",
@@ -16750,18 +16329,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20220823000000002322",
-  "link_pk": "15109058",
-  "ext_hint": {
-   "grids": [
-    "Grid_20220823000000000632_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20220823000000000632_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220823000000000632_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15012299",
@@ -16805,7 +16374,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109068",
@@ -16831,8 +16400,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220826000000000649_1/1/5"
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101446",
@@ -16858,7 +16426,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/frcDsstrPrevnt.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15040630",
@@ -16913,7 +16481,6 @@
     "subject"
    ]
   },
-  "detail_err": "Remote end closed connection without response",
   "spec": {
    "host": "apis.data.go.kr",
    "scheme": "https",
@@ -16973,11 +16540,46 @@
       "atchfileUrl3": "첨부파일 다운 url3"
      },
      "full": "https://apis.data.go.kr/1390804/Nihhs_TechInfo/selectTechInfoList"
+    },
+    {
+     "path": "/1390804/Nihhs_TechInfo/selectTechInfoView",
+     "sum": "원예·특용작물 기술정보 상세보기",
+     "params": [
+      {
+       "name": "ServiceKey",
+       "req": true,
+       "desc": "서비스키",
+       "sample": "-"
+      },
+      {
+       "name": "idx",
+       "req": true,
+       "desc": "게시글 인덱스",
+       "sample": "32302"
+      }
+     ],
+     "props": {
+      "resultCode": "결과코드",
+      "resultMsg": "결과메시지",
+      "repcategory": "API 명",
+      "contentId": "게시글 INDEX",
+      "subject": "글 제목",
+      "contentsKor": "글 내용",
+      "regDate": "글 등록일",
+      "originUrl": "원 게시글 URL",
+      "atchfileNm1": "첨부파일명1",
+      "atchfileUrl1": "첨부파일 다운 url1",
+      "atchfileNm2": "첨부파일명2",
+      "atchfileUrl2": "첨부파일 다운 url2",
+      "atchfileNm3": "첨부파일명3",
+      "atchfileUrl3": "첨부파일 다운 url3"
+     },
+     "full": "https://apis.data.go.kr/1390804/Nihhs_TechInfo/selectTechInfoView"
     }
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15140549",
@@ -17003,7 +16605,8 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20240625000000000654_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15121330",
@@ -17024,7 +16627,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057104",
@@ -17050,7 +16653,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151028000000000248_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101389",
@@ -17076,7 +16679,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/farmAppTech.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15140547",
@@ -17102,7 +16705,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20240625000000000660_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15140550",
@@ -17117,18 +16720,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20240625000000002462",
-  "link_pk": "15140550",
-  "ext_hint": {
-   "grids": [
-    "Grid_20240625000000000655_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20240625000000000655_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20240625000000000655_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057828",
@@ -17146,7 +16739,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=HT09219440LT43H89TAR1522789&infSeq=3",
   "link_pk": "15057828",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15083591",
@@ -17172,7 +16765,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/uptodeFarmngTchnlgyInfo.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059258",
@@ -17187,8 +16780,10 @@
    "urls": [],
    "names": []
   },
-  "link_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
-  "fetched": "2026-12-19"
+  "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=TO0YIYI76S1QBV7CH3CV1479663&infSeq=3",
+  "link_pk": "15059258",
+  "ext_err": "The read operation timed out",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058607",
@@ -17206,7 +16801,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=VHBFO6H89O214K80N4M81406098&infSeq=3",
   "link_pk": "15058607",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056853",
@@ -17224,7 +16819,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=SV61976S5SS7XN06YRPX11648631&infSeq=2&order=&loc=&searchWord=%EC%B6%95%EC%82%B0%EB%AC%BC+%EB%8F%84%EC%B6%95%ED%9B%84+%EC%A7%80%EC%9C%A1+%EC%9E%94%EB%A5%98%EA%B2%80%EC%82%AC+%EC%A7%91%EA%B3%84+%ED%98%84%ED%99%A9#2",
   "link_pk": "15056853",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059076",
@@ -17242,7 +16837,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=MOT85A5L3KE0VMGWXSV0737904&infSeq=3&order=&loc=&searchWord=%EB%8F%84%EC%B6%95%EC%9E%A5%C2%B7%EC%A7%91%EC%9C%A0%EC%9E%A5+%ED%98%84%ED%99%A9",
   "link_pk": "15059076",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056595",
@@ -17357,7 +16952,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056673",
@@ -17468,8 +17063,8 @@
      "full": "https://apis.data.go.kr/6260000/KjMarketAuction/getSaleGoods"
     },
     {
-     "path": "/6260000/KjMarketAuction/getAuctionResult",
-     "sum": "실시간 경락결과",
+     "path": "/6260000/KjMarketAuction/getAuctionResultTotal",
+     "sum": "경락 결과 집계",
      "params": [
       {
        "name": "serviceKey",
@@ -17490,22 +17085,16 @@
        "sample": "5"
       },
       {
-       "name": "compName",
+       "name": "coCode",
        "req": false,
-       "desc": "도매법인",
-       "sample": "B"
+       "desc": "법인코드",
+       "sample": "A"
       },
       {
-       "name": "auDate",
+       "name": "auMonth",
        "req": false,
-       "desc": "수탁일자",
-       "sample": "20221011"
-      },
-      {
-       "name": "fishName",
-       "req": false,
-       "desc": "품목명",
-       "sample": "(냉)명태"
+       "desc": "수탁년월",
+       "sample": "202210"
       },
       {
        "name": "resultType",
@@ -17520,22 +17109,21 @@
       "numOfRows": "한 페이지 결과 수",
       "pageNo": "페이지 수",
       "totalCount": "데이터 총 개수",
-      "auDate": "수탁일자",
       "coCode": "법인코드",
-      "compName": "도매법인",
-      "fishName": "품목명",
-      "amoNo": "수량(box)",
-      "goodScale": "중량(kg)",
-      "locName": "산지명",
-      "goodGradeName": "등급품질명",
-      "acceptCost": "낙찰가(원)"
+      "coName": "법인명",
+      "auDate": "수탁일자",
+      "nowamo": "거래물량(kg)",
+      "amoratio": "물량비(%)",
+      "nowcost": "거래금액(원)",
+      "costratio": "금액비(%)",
+      "auMonth": "수탁년월"
      },
-     "full": "https://apis.data.go.kr/6260000/KjMarketAuction/getAuctionResult"
+     "full": "https://apis.data.go.kr/6260000/KjMarketAuction/getAuctionResultTotal"
     }
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058271",
@@ -17587,7 +17175,7 @@
     "xml"
    ]
   },
-  "detail_err": "Remote end closed connection without response",
+  "detail_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
   "spec": {
    "host": "apis.data.go.kr",
    "scheme": "https",
@@ -17662,8 +17250,8 @@
      "full": "https://apis.data.go.kr/6260000/KjMarketCost/getDailyCost"
     },
     {
-     "path": "/6260000/KjMarketCost/getMonthCost",
-     "sum": "월간평균경락가격",
+     "path": "/6260000/KjMarketCost/getWeekCost",
+     "sum": "주간평균경락가격",
      "params": [
       {
        "name": "serviceKey",
@@ -17690,16 +17278,16 @@
        "sample": "A"
       },
       {
+       "name": "auDate",
+       "req": false,
+       "desc": "수탁일자",
+       "sample": "20221011"
+      },
+      {
        "name": "fishName",
        "req": false,
        "desc": "품목명",
-       "sample": "(선)은갈치"
-      },
-      {
-       "name": "auMonth",
-       "req": false,
-       "desc": "수탁년월",
-       "sample": "202210"
+       "sample": "(선)황돔"
       },
       {
        "name": "resultType",
@@ -17714,7 +17302,6 @@
       "numOfRows": "한 페이지 결과 수",
       "pageNo": "페이지 수",
       "totalCount": "데이터 총 개수",
-      "auMonth": "수탁년월",
       "coCode": "법인코드",
       "coName": "법인명",
       "fishName": "품목명",
@@ -17725,15 +17312,16 @@
       "low": "최저가(원)",
       "high": "최고가(원)",
       "avg": "평균가(원)",
-      "bAvg": "전월평균가(원)",
-      "ratio": "a/b(%)"
+      "bAvg": "전주평균가(원)",
+      "ratio": "a/b(%)",
+      "auDate": "수탁일자"
      },
-     "full": "https://apis.data.go.kr/6260000/KjMarketCost/getMonthCost"
+     "full": "https://apis.data.go.kr/6260000/KjMarketCost/getWeekCost"
     }
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056542",
@@ -18038,7 +17626,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15141811",
@@ -18079,7 +17667,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15109060",
@@ -18100,7 +17689,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109062",
@@ -18124,8 +17713,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Api_20220824000000000643_2/1/5"
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156005",
@@ -18206,7 +17794,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
  },
  {
   "id": "15059179",
@@ -18224,7 +17813,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&sortColumn=&sortDirection=&infId=44PR229P80JZ057W52681634901&infSeq=2&searchWord=%EC%88%98%EC%82%B0%EC%97%85+%EC%A7%91%EA%B3%84+%ED%98%84%ED%99%A9",
   "link_pk": "15059179",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058655",
@@ -18540,7 +18129,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15089066",
@@ -18565,7 +18154,7 @@
     "https://www.nifs.go.kr/OpenAPI_xml"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15001702",
@@ -18588,7 +18177,8 @@
     "http://www.nfqs.go.kr/hpmg/front/api/qrnt_opr_fcts_api.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15057994",
@@ -18614,7 +18204,7 @@
     "http://psis.rda.go.kr/openApi/service.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080939",
@@ -18629,18 +18219,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.nongsaro.go.kr/portal/ps/psn/psnj/openApiLst.ps?menuId=PS65428&pageIndex=1&pageSize=&sLclasCode=&sText=%EA%B3%BC%EC%88%98+%EC%83%9D%EC%82%B0%EB%8B%A8%EC%A7%80",
-  "link_pk": "15080939",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "http://api.nongsaro.go.kr/sample/ajax/fruitGrowingArea/fruitGrowingArea.html",
-    "http://blog.naver.com/openapi/share",
-    "http://www.nongsaro.go.kr/portal/ps/psn/psnj/OpenApiLst.ps",
-    "https://www.nongsaro.go.kr/portal/apiManual/fruitGrowingArea.zip"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15095473",
@@ -18692,8 +18272,8 @@
    "scheme": "https",
    "ops": [
     {
-     "path": "/1390802/AgriWeather/WeatherObsrInfo/GrwDay/getWeatherDegreeDayList",
-     "sum": "농업기상 관측지대별 생장도일 조회",
+     "path": "/1390802/AgriWeather/WeatherObsrInfo/GrwDay/getWeatherDegreeDaySpotList",
+     "sum": "농업기상 관측지점별 생장도일 조회",
      "params": [
       {
        "name": "serviceKey",
@@ -18702,28 +18282,28 @@
        "sample": "인증키"
       },
       {
-       "name": "zone_Code",
+       "name": "obsr_Spot_Code",
        "req": false,
-       "desc": "관측지대 코드",
-       "sample": "1"
+       "desc": "관측지점 코드",
+       "sample": "477802A001"
       },
       {
        "name": "begin_Date",
        "req": false,
        "desc": "관측 시작일자",
-       "sample": "2019-04-01"
+       "sample": "2019-03-01"
       },
       {
        "name": "end_Date",
        "req": false,
        "desc": "관측 종료일자",
-       "sample": "2019-04-30"
+       "sample": "2019-03-29"
       },
       {
        "name": "growth_Temp_Crop_Code",
        "req": false,
        "desc": "생장개시온도 작물 코드",
-       "sample": "03"
+       "sample": "04"
       },
       {
        "name": "growth_Temp",
@@ -18736,8 +18316,8 @@
       "result_Code": "결과 코드",
       "result_Msg": "결과 메시지",
       "items": "조회결과 목록",
-      "zone_Code": "관측지대 코드",
-      "zone_Name": "관측지대 명",
+      "obsr_Spot_Code": "관측지점 코드",
+      "obsr_Spot_Nm": "관측지점 명",
       "growth_Temp_Crop_Code": "생장개시온도 작물 코드",
       "growth_Temp_Crop_Nm": "생장개시온도 작물 명",
       "growth_Temp": "생장개시온도",
@@ -18746,12 +18326,12 @@
       "five_Growth_Degree_Day": "5년 평년",
       "growth_Degree_Day": "생장 도일"
      },
-     "full": "https://apis.data.go.kr/1390802/AgriWeather/WeatherObsrInfo/GrwDay/getWeatherDegreeDayList"
+     "full": "https://apis.data.go.kr/1390802/AgriWeather/WeatherObsrInfo/GrwDay/getWeatherDegreeDaySpotList"
     }
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058300",
@@ -18772,7 +18352,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102910",
@@ -18798,7 +18378,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141225000000000162_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058328",
@@ -18824,7 +18404,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161216000000000426_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059332",
@@ -18850,7 +18430,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161216000000000424_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059452",
@@ -18871,7 +18451,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15041772",
@@ -18897,8 +18477,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/manureRecycling.zip"
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102911",
@@ -18924,7 +18503,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141225000000000164_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15111641",
@@ -18947,7 +18526,7 @@
     "http://api.mcee.go.kr/geoserver/me/wms"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057124",
@@ -18968,8 +18547,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15140559",
@@ -18984,18 +18562,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20240625000000002465",
-  "link_pk": "15140559",
-  "ext_hint": {
-   "grids": [
-    "Grid_20240625000000000658_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20240625000000000658_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20240625000000000658_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15140562",
@@ -19021,7 +18589,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20240625000000000659_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15140560",
@@ -19047,8 +18615,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20240625000000000657_1/1/5"
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058064",
@@ -19066,7 +18633,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=DZJCSENGY07VTW081XJH14715251&infSeq=3&order=&loc=&searchWord=%EC%A2%85%EC%98%A4%EB%A6%AC%EC%97%85+%ED%98%84%ED%99%A9",
   "link_pk": "15058064",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058030",
@@ -19084,7 +18651,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=P12M591DNY11VFR994R21346082&infSeq=3",
   "link_pk": "15058030",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15083770",
@@ -19222,7 +18789,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15074332",
@@ -19249,7 +18816,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109061",
@@ -19265,7 +18832,8 @@
    "names": []
   },
   "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15078893",
@@ -19509,7 +19077,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109066",
@@ -19535,7 +19103,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220826000000000647_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109067",
@@ -19550,8 +19118,18 @@
    "urls": [],
    "names": []
   },
-  "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20221205000000002357",
+  "link_pk": "15109067",
+  "ext_hint": {
+   "grids": [
+    "Grid_20220826000000000648_1"
+   ],
+   "apis": [
+    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20220826000000000648_1/1/5",
+    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220826000000000648_1/1/5"
+   ]
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15141320",
@@ -19603,7 +19181,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15141808",
@@ -19660,7 +19239,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156054",
@@ -19725,7 +19304,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15109059",
@@ -19751,7 +19331,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220823000000000633_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156073",
@@ -19801,7 +19381,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156060",
@@ -19859,7 +19439,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156026",
@@ -19915,7 +19495,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15156018",
@@ -19951,7 +19532,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156022",
@@ -19986,7 +19567,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056670",
@@ -20587,7 +20168,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058627",
@@ -21103,171 +20684,6 @@
      "full": "https://apis.data.go.kr/B552895/rest/farmmap/getFarmmapAgricultureWeatherService/getCoordinateBasedDayFarmimgWeatherInfo"
     },
     {
-     "path": "/B552895/rest/farmmap/getFarmmapAgricultureWeatherService/getPnuBasedHourFarmimgWeatherInfo",
-     "sum": "PNU기반 시간별 농업 기상 상세조회",
-     "params": [
-      {
-       "name": "serviceKey",
-       "req": true,
-       "desc": "인증키",
-       "sample": "인증키(URL Encode)"
-      },
-      {
-       "name": "numOfRows",
-       "req": true,
-       "desc": "한 페이지 결과 수",
-       "sample": "10"
-      },
-      {
-       "name": "pageNo",
-       "req": true,
-       "desc": "페이지 번호",
-       "sample": "1"
-      },
-      {
-       "name": "type",
-       "req": true,
-       "desc": "데이터 타입",
-       "sample": "xml"
-      },
-      {
-       "name": "pnuCode",
-       "req": true,
-       "desc": "PNU 코드",
-       "sample": "5173035022200200001"
-      },
-      {
-       "name": "date",
-       "req": true,
-       "desc": "조회일",
-       "sample": "20250101"
-      },
-      {
-       "name": "yearCount",
-       "req": false,
-       "desc": "동일 시점 과거 년수",
-       "sample": "3"
-      }
-     ],
-     "props": {
-      "totalCount": "전체 응답 결과 수",
-      "numOfRows": "한 페이지 결과 수",
-      "pageNo": "페이지 번호",
-      "resultCode": "응답메시지 코드",
-      "resultMsg": "응답메시지 내용",
-      "type": "데이터 타입",
-      "fmapInnb": "팜맵고유번호",
-      "fmapBdcrd": "팜맵경계좌표",
-      "intprCd": "판독코드",
-      "intprNm": "판독명",
-      "pnuLnmCd": "PNU지번코드",
-      "obsrTm": "관측시간",
-      "tp150": "기온150CM",
-      "ttp150": "최고기온150CM",
-      "ltp150": "최저기온150CM",
-      "tp50": "기온50CM",
-      "ttp50": "최고기온50CM",
-      "ltp50": "최저기온50CM",
-      "tp400": "기온400CM",
-      "ttp400": "최고기온400CM",
-      "ltp400": "최저기온400CM",
-      "wd300": "풍향300CM",
-      "twd300": "최고풍향300CM",
-      "lwd300": "최저풍향300CM",
-      "wd150": "풍향150CM",
-      "twd150": "최고풍향150CM",
-      "lwd150": "최저풍향150CM",
-      "wd1000": "풍향1000CM",
-      "twd1000": "최고풍향1000CM",
-      "lwd1000": "최저풍향1000CM",
-      "ws300": "풍속300CM",
-      "tws300": "최고풍속300CM",
-      "lws300": "최저풍속300CM",
-      "ws150": "풍속150CM",
-      "tws150": "최고풍속150CM",
-      "lws150": "최저풍속150CM",
-      "ws1000": "풍속1000CM",
-      "tws1000": "최고풍속1000CM",
-      "lws1000": "최저풍속1000CM",
-      "hd150": "습도150CM",
-      "thd150": "최고습도150CM",
-      "lhd150": "최저습도150CM",
-      "hd50": "습도50CM",
-      "thd50": "최고습도50CM",
-      "lhd50": "최저습도50CM",
-      "hd400": "습도400CM",
-      "thd400": "최고습도400CM",
-      "lhd400": "최저습도400CM",
-      "afp": "강수량",
-      "sm10": "토양수분값10CM",
-      "tsm10": "최고토양수분값10CM",
-      "lsm10": "최저토양수분값10CM",
-      "sm20": "토양수분값20CM",
-      "tsm20": "최고토양수분값20CM",
-      "lsm20": "최저토양수분값20CM",
-      "sm30": "토양수분값30CM",
-      "tsm30": "최고토양수분값30CM",
-      "lsm30": "최저토양수분값30CM",
-      "dwcnTime": "결로시간",
-      "slq": "일사량",
-      "ssTime": "일조시간",
-      "frtp": "초상온도",
-      "tfrtp": "최고초상온도",
-      "lfrtp": "최저초상온도",
-      "ugtp10": "지중온도10CM",
-      "tugtp10": "최고지중온도10CM",
-      "lugtp10": "최저지중온도10CM",
-      "Ugtp5": "지중온도5CM",
-      "tugtp5": "최고지중온도5CM",
-      "lugtp5": "최저지중온도5CM",
-      "ugtp20": "지중온도20CM",
-      "tugtp20": "최고지중온도20CM",
-      "lugtp20": "최저지중온도20CM",
-      "afv": "증발량",
-      "uwtp": "수중온도",
-      "tuwtp5": "최고수중온도5CM",
-      "ltuwtp5": "최저수중온도5CM",
-      "ughtcq10": "지중열전도량10CM",
-      "tughtcq10": "최고지중열전도량10CM",
-      "lughtcq10": "최저지중열전도량10CM",
-      "smcr10": "토양수분보정값10CM",
-      "tsmcr10": "최고토양수분보정값10CM",
-      "lsmcr10": "최저토양수분보정값10CM",
-      "smcr20": "토양수분보정값20CM",
-      "tsmcr20": "최고토양수분보정값20CM",
-      "lsmcr20": "최저토양수분보정값20CM",
-      "smcr30": "토양수분보정값30CM",
-      "tsmcr30": "최고토양수분보정값30CM",
-      "lsmcr30": "최저토양수분보정값30CM",
-      "kUgtp30": "기상청_지중온도30CM",
-      "kUgtp20": "기상청_지중온도20CM",
-      "kUgtp10": "기상청_지중온도10CM",
-      "kUgtp5": "기상청_지중온도5CM",
-      "kSrtp": "기상청_지면온도",
-      "kPhnmno": "기상청_현상번호",
-      "kSrfStcd": "기상청_지면상태코드",
-      "kMdov": "기상청_시정",
-      "kLhcc": "기상청_최저운고",
-      "kShpclCd": "기상청_운형코드",
-      "kMclam": "기상청_중하층운량",
-      "kClam": "기상청_전운량",
-      "kH3sdq": "기상청_3시간적설량",
-      "kSdq": "기상청_적설량",
-      "kSlq": "기상청_일사량",
-      "kSsTime": "기상청_일조시간",
-      "kSa": "기상청_해면기압",
-      "kAar": "기상청_현지기압",
-      "kDptp": "기상청_이슬점온도",
-      "kVppr": "기상청_증기압",
-      "kHd": "기상청_습도",
-      "kWd": "기상청_풍향",
-      "kWs": "기상청_풍속",
-      "kAfp": "기상청_강수량",
-      "kTp": "기상청_기온"
-     },
-     "full": "https://apis.data.go.kr/B552895/rest/farmmap/getFarmmapAgricultureWeatherService/getPnuBasedHourFarmimgWeatherInfo"
-    },
-    {
      "path": "/B552895/rest/farmmap/getFarmmapAgricultureWeatherService/getPnuBasedDayFarmimgWeatherInfo",
      "sum": "PNU기반 일별 농업 기상 상세조회",
      "params": [
@@ -21460,6 +20876,171 @@
       "kM10Tap": "기상청_10분최고강수량"
      },
      "full": "https://apis.data.go.kr/B552895/rest/farmmap/getFarmmapAgricultureWeatherService/getPnuBasedDayFarmimgWeatherInfo"
+    },
+    {
+     "path": "/B552895/rest/farmmap/getFarmmapAgricultureWeatherService/getIdBasedHourFarmimgWeatherInfo",
+     "sum": "팜맵ID기반 시간별 농업 기상 상세조회",
+     "params": [
+      {
+       "name": "serviceKey",
+       "req": true,
+       "desc": "인증키",
+       "sample": "인증키(URL Encode)"
+      },
+      {
+       "name": "numOfRows",
+       "req": true,
+       "desc": "한 페이지 결과 수",
+       "sample": "10"
+      },
+      {
+       "name": "pageNo",
+       "req": true,
+       "desc": "페이지 번호",
+       "sample": "1"
+      },
+      {
+       "name": "type",
+       "req": true,
+       "desc": "데이터 타입",
+       "sample": "xml"
+      },
+      {
+       "name": "id",
+       "req": true,
+       "desc": "팜맵 고유번호",
+       "sample": "427303502200057"
+      },
+      {
+       "name": "date",
+       "req": true,
+       "desc": "조회일",
+       "sample": "20250101"
+      },
+      {
+       "name": "yearCount",
+       "req": false,
+       "desc": "동일 시점 과거 년수",
+       "sample": "3"
+      }
+     ],
+     "props": {
+      "totalCount": "전체 응답 결과 수",
+      "numOfRows": "한 페이지 결과 수",
+      "pageNo": "페이지 번호",
+      "resultCode": "응답메시지 코드",
+      "resultMsg": "응답메시지 내용",
+      "type": "데이터 타입",
+      "fmapInnb": "팜맵고유번호",
+      "fmapBdcrd": "팜맵경계좌표",
+      "intprCd": "판독코드",
+      "intprNm": "판독명",
+      "pnuLnmCd": "PNU지번코드",
+      "obsrTm": "관측시간",
+      "tp150": "기온150CM",
+      "ttp150": "최고기온150CM",
+      "ltp150": "최저기온150CM",
+      "tp50": "기온50CM",
+      "ttp50": "최고기온50CM",
+      "ltp50": "최저기온50CM",
+      "tp400": "기온400CM",
+      "ttp400": "최고기온400CM",
+      "ltp400": "최저기온400CM",
+      "wd300": "풍향300CM",
+      "twd300": "최고풍향300CM",
+      "lwd300": "최저풍향300CM",
+      "wd150": "풍향150CM",
+      "twd150": "최고풍향150CM",
+      "lwd150": "최저풍향150CM",
+      "wd1000": "풍향1000CM",
+      "twd1000": "최고풍향1000CM",
+      "lwd1000": "최저풍향1000CM",
+      "ws300": "풍속300CM",
+      "tws300": "최고풍속300CM",
+      "lws300": "최저풍속300CM",
+      "ws150": "풍속150CM",
+      "tws150": "최고풍속150CM",
+      "lws150": "최저풍속150CM",
+      "ws1000": "풍속1000CM",
+      "tws1000": "최고풍속1000CM",
+      "lws1000": "최저풍속1000CM",
+      "hd150": "습도150CM",
+      "thd150": "최고습도150CM",
+      "lhd150": "최저습도150CM",
+      "hd50": "습도50CM",
+      "thd50": "최고습도50CM",
+      "lhd50": "최저습도50CM",
+      "hd400": "습도400CM",
+      "thd400": "최고습도400CM",
+      "lhd400": "최저습도400CM",
+      "afp": "강수량",
+      "sm10": "토양수분값10CM",
+      "tsm10": "최고토양수분값10CM",
+      "lsm10": "최저토양수분값10CM",
+      "sm20": "토양수분값20CM",
+      "tsm20": "최고토양수분값20CM",
+      "lsm20": "최저토양수분값20CM",
+      "sm30": "토양수분값30CM",
+      "tsm30": "최고토양수분값30CM",
+      "lsm30": "최저토양수분값30CM",
+      "dwcnTime": "결로시간",
+      "slq": "일사량",
+      "ssTime": "일조시간",
+      "frtp": "초상온도",
+      "tfrtp": "최고초상온도",
+      "lfrtp": "최저초상온도",
+      "ugtp10": "지중온도10CM",
+      "tugtp10": "최고지중온도10CM",
+      "lugtp10": "최저지중온도10CM",
+      "Ugtp5": "지중온도5CM",
+      "tugtp5": "최고지중온도5CM",
+      "lugtp5": "최저지중온도5CM",
+      "ugtp20": "지중온도20CM",
+      "tugtp20": "최고지중온도20CM",
+      "lugtp20": "최저지중온도20CM",
+      "afv": "증발량",
+      "uwtp": "수중온도",
+      "tuwtp5": "최고수중온도5CM",
+      "ltuwtp5": "최저수중온도5CM",
+      "ughtcq10": "지중열전도량10CM",
+      "tughtcq10": "최고지중열전도량10CM",
+      "lughtcq10": "최저지중열전도량10CM",
+      "smcr10": "토양수분보정값10CM",
+      "tsmcr10": "최고토양수분보정값10CM",
+      "lsmcr10": "최저토양수분보정값10CM",
+      "smcr20": "토양수분보정값20CM",
+      "tsmcr20": "최고토양수분보정값20CM",
+      "lsmcr20": "최저토양수분보정값20CM",
+      "smcr30": "토양수분보정값30CM",
+      "tsmcr30": "최고토양수분보정값30CM",
+      "lsmcr30": "최저토양수분보정값30CM",
+      "kUgtp30": "기상청_지중온도30CM",
+      "kUgtp20": "기상청_지중온도20CM",
+      "kUgtp10": "기상청_지중온도10CM",
+      "kUgtp5": "기상청_지중온도5CM",
+      "kSrtp": "기상청_지면온도",
+      "kPhnmno": "기상청_현상번호",
+      "kSrfStcd": "기상청_지면상태코드",
+      "kMdov": "기상청_시정",
+      "kLhcc": "기상청_최저운고",
+      "kShpclCd": "기상청_운형코드",
+      "kMclam": "기상청_중하층운량",
+      "kClam": "기상청_전운량",
+      "kH3sdq": "기상청_3시간적설량",
+      "kSdq": "기상청_적설량",
+      "kSlq": "기상청_일사량",
+      "kSsTime": "기상청_일조시간",
+      "kSa": "기상청_해면기압",
+      "kAar": "기상청_현지기압",
+      "kDptp": "기상청_이슬점온도",
+      "kVppr": "기상청_증기압",
+      "kHd": "기상청_습도",
+      "kWd": "기상청_풍향",
+      "kWs": "기상청_풍속",
+      "kAfp": "기상청_강수량",
+      "kTp": "기상청_기온"
+     },
+     "full": "https://apis.data.go.kr/B552895/rest/farmmap/getFarmmapAgricultureWeatherService/getIdBasedHourFarmimgWeatherInfo"
     },
     {
      "path": "/B552895/rest/farmmap/getFarmmapAgricultureWeatherService/getIdBasedDayFarmimgWeatherInfo",
@@ -21658,7 +21239,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156865",
@@ -21683,7 +21264,7 @@
     "https://www.nifs.go.kr/OpenAPI_xml"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058613",
@@ -21701,7 +21282,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&sortColumn=&sortDirection=&infId=J9IE3LY1W9WXV3LRJBWO19576573&infSeq=2&searchWord=%EC%8B%9C%EA%B5%B0%EB%B3%84%EC%96%B4%ED%95%AD%EC%88%98+%ED%98%84%ED%99%A9",
   "link_pk": "15058613",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057947",
@@ -21828,7 +21409,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057215",
@@ -21876,78 +21457,8 @@
     "xml"
    ]
   },
-  "spec": {
-   "host": "apis.data.go.kr",
-   "scheme": "https",
-   "ops": [
-    {
-     "path": "/1192000/select0100List/getselect0100List",
-     "sum": "국가별 수산물 수출입 순위 정보 조회",
-     "params": [
-      {
-       "name": "serviceKey",
-       "req": true,
-       "desc": "서비스키",
-       "sample": "-"
-      },
-      {
-       "name": "pageNo",
-       "req": true,
-       "desc": "페이지 번호",
-       "sample": "1"
-      },
-      {
-       "name": "numOfRows",
-       "req": true,
-       "desc": "한 페이지 결과 수",
-       "sample": "10"
-      },
-      {
-       "name": "type",
-       "req": false,
-       "desc": "구분",
-       "sample": "xml"
-      },
-      {
-       "name": "baseDt",
-       "req": true,
-       "desc": "기준년월",
-       "sample": "202201"
-      },
-      {
-       "name": "nationNm",
-       "req": false,
-       "desc": "국가명",
-       "sample": "일본"
-      },
-      {
-       "name": "imxprtSeNm",
-       "req": false,
-       "desc": "수출입구분명",
-       "sample": "수입"
-      }
-     ],
-     "props": {
-      "resultCode": "결과코드",
-      "resultMsg": "결과메시지",
-      "numOfRows": "한 페이지 결과 수",
-      "pageNo": "페이지 번호",
-      "totalCount": "전체 결과 수",
-      "stdyymm": "기준년월",
-      "nationCode": "국가코드",
-      "imxprtSeCode": "수출입구분코드",
-      "rank": "순위",
-      "nationNm": "국가명",
-      "imxprtSeNm": "수출입구분명",
-      "imxprtWt": "수출입중량",
-      "imxprtDollarAmount": "수출입미화금액"
-     },
-     "full": "https://apis.data.go.kr/1192000/select0100List/getselect0100List"
-    }
-   ],
-   "from": "detail"
-  },
-  "fetched": "2026-12-19"
+  "detail_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056602",
@@ -21996,8 +21507,86 @@
     "xml"
    ]
   },
-  "detail_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "spec": {
+   "host": "apis.data.go.kr",
+   "scheme": "https",
+   "ops": [
+    {
+     "path": "/1192000/select0080List/getselect0080List",
+     "sum": "수산물 HSK품목별 수출입 현황 조회",
+     "params": [
+      {
+       "name": "serviceKey",
+       "req": true,
+       "desc": "인증키",
+       "sample": "-"
+      },
+      {
+       "name": "numOfRows",
+       "req": true,
+       "desc": "표시건수",
+       "sample": "10"
+      },
+      {
+       "name": "pageNo",
+       "req": true,
+       "desc": "페이지번호",
+       "sample": "1"
+      },
+      {
+       "name": "type",
+       "req": false,
+       "desc": "구분",
+       "sample": "xml"
+      },
+      {
+       "name": "baseDt",
+       "req": true,
+       "desc": "기준년월",
+       "sample": "202201"
+      },
+      {
+       "name": "imxprtSeNm",
+       "req": false,
+       "desc": "수출입구분명",
+       "sample": "수입"
+      },
+      {
+       "name": "hskTrfclsfCode",
+       "req": false,
+       "desc": "HSK 품목분류코드",
+       "sample": "0106903010"
+      },
+      {
+       "name": "hsPrdlstNm",
+       "req": false,
+       "desc": "HSK 품목명",
+       "sample": "갯지렁이"
+      }
+     ],
+     "props": {
+      "resultCode": "결과코드",
+      "resultMsg": "결과메세지",
+      "numOfRows": "한 페이지 결과 수",
+      "pageNo": "페이지 수",
+      "totalCount": "데이터 총 개수",
+      "stdYymm": "기준년월",
+      "hskTrfclsfCode": "HSK품목분류코드",
+      "imxprtSeCode": "수출입구분코드",
+      "hsPrdlstNm": "HSK품목명",
+      "hskPrdlstLclasCode": "HSK대분류코드",
+      "hskPrdlstMlsfcCode": "HSK중분류코드",
+      "hskPrdlstSclasCode": "HSK소분류코드",
+      "imxprtSeNm": "수출입구분명",
+      "imxprtWt": "수출입중량",
+      "imxprtDollarAmount": "수출입미화금액"
+     },
+     "full": "https://apis.data.go.kr/1192000/select0080List/getselect0080List"
+    }
+   ],
+   "from": "detail"
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15002034",
@@ -22018,7 +21607,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058504",
@@ -22033,15 +21622,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://ncpms.rda.go.kr/npms/apiDtlPopup16.np",
-  "link_pk": "15058504",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "http://ncpms.rda.go.kr/npmsAPI/service"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15078194",
@@ -23081,7 +22663,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15073274",
@@ -23212,7 +22794,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15095479",
@@ -23282,8 +22864,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15108406",
@@ -23428,7 +23009,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15095468",
@@ -23559,7 +23140,8 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15052501",
@@ -23580,8 +23162,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15121334",
@@ -23602,7 +23183,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15121324",
@@ -23623,7 +23204,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057300",
@@ -23649,7 +23230,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161216000000000425_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15121325",
@@ -23670,7 +23251,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15140552",
@@ -23696,7 +23277,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20240625000000000661_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080743",
@@ -23722,7 +23303,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161206000000000390_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15128301",
@@ -23746,7 +23327,7 @@
     "https://www.seogu.go.kr/seoguAPI/3660000/"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080631",
@@ -23772,7 +23353,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151027000000000241_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15097251",
@@ -23812,74 +23393,8 @@
     "totalCount"
    ]
   },
-  "spec": {
-   "host": "apis.data.go.kr",
-   "scheme": "https",
-   "ops": [
-    {
-     "path": "/5080000/lvstckexcrsDhgpInstlPrmisnFrmhsSportService/getLvstckexcrsDhgpInstlPrmisnFrmhsSport",
-     "sum": "구미시 가축분뇨 배출시설 설치 허가 농가 현황",
-     "params": [
-      {
-       "name": "serviceKey",
-       "req": false,
-       "desc": "인증키",
-       "sample": "인증키(URL Encode)"
-      },
-      {
-       "name": "pageNo",
-       "req": false,
-       "desc": "페이지 번호",
-       "sample": "1"
-      },
-      {
-       "name": "numOfRows",
-       "req": false,
-       "desc": "한 페이지 결과 수",
-       "sample": "10"
-      },
-      {
-       "name": "sn",
-       "req": false,
-       "desc": "연번",
-       "sample": "1"
-      },
-      {
-       "name": "cmpnm",
-       "req": false,
-       "desc": "상호",
-       "sample": "운영주체\\n(농업회사법인(주)국민)"
-      },
-      {
-       "name": "locplc",
-       "req": false,
-       "desc": "소재지",
-       "sample": "선산읍 완전리 427-154 외14필지"
-      },
-      {
-       "name": "cttpc",
-       "req": false,
-       "desc": "연락처",
-       "sample": "054-955-2266 481-2264"
-      }
-     ],
-     "props": {
-      "numOfRows": "한 페이지 결과 수",
-      "resultCode": "결과코드",
-      "totalCount": "데이터 총 개수",
-      "pageNo": "페이지 번호",
-      "resultMsg": "결과메세지",
-      "sn": "연번",
-      "cmpnm": "상호",
-      "locplc": "소재지",
-      "cttpc": "연락처"
-     },
-     "full": "https://apis.data.go.kr/5080000/lvstckexcrsDhgpInstlPrmisnFrmhsSportService/getLvstckexcrsDhgpInstlPrmisnFrmhsSport"
-    }
-   ],
-   "from": "detail"
-  },
-  "fetched": "2026-12-19"
+  "detail_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15140557",
@@ -23905,7 +23420,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20240625000000000656_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059478",
@@ -23923,7 +23438,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&sortColumn=&sortDirection=&infId=Z69L11L87857CU5163MI696522&infSeq=3",
   "link_pk": "15059478",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056696",
@@ -23941,7 +23456,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=XZC1X4KF79YA8K4M860811982179&infSeq=2",
   "link_pk": "15056696",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056609",
@@ -23959,7 +23474,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&sortColumn=&sortDirection=&infId=M4X8730RJFV42LD0M16M658708&infSeq=3",
   "link_pk": "15056609",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3068147",
@@ -23985,7 +23500,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141119000000000055_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056737",
@@ -24000,10 +23515,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=JMGZE10393I5CZWW2T6H2342056&infSeq=3&order=&loc=&searchWord=%EA%B0%80%EC%B6%95+%EC%A0%84%EC%97%BC%EB%B3%91+%EB%B0%9C%EC%83%9D+%ED%98%84%ED%99%A9",
-  "link_pk": "15056737",
-  "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059260",
@@ -24021,7 +23534,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?infId=LPSUG67BOWTHHMHGN86V28394946&infSeq=3",
   "link_pk": "15059260",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15121567",
@@ -24042,7 +23555,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15163156",
@@ -24065,7 +23578,7 @@
     "https://ax.mafra.go.kr/portal/apiRequest"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15087239",
@@ -24092,8 +23605,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15083771",
@@ -24231,7 +23743,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15160312",
@@ -24296,7 +23808,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15106661",
@@ -24346,7 +23858,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15087188",
@@ -24372,7 +23884,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/insectAgchApplc.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076020",
@@ -24394,7 +23906,7 @@
    "apis": []
   },
   "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15075999",
@@ -24415,7 +23927,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064169",
@@ -24441,7 +23953,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/mlrdCuration.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056832",
@@ -24543,7 +24055,8 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15156065",
@@ -24593,7 +24106,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156063",
@@ -24646,7 +24159,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156064",
@@ -24696,7 +24209,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109063",
@@ -24722,7 +24235,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220826000000000646_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156070",
@@ -24771,7 +24284,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057064",
@@ -24911,7 +24424,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058859",
@@ -25043,7 +24556,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156002",
@@ -25078,7 +24591,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156011",
@@ -25119,7 +24632,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15155994",
@@ -25159,7 +24672,7 @@
    ]
   },
   "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15109229",
@@ -25183,7 +24696,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Api_20161207000000000394_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15157290",
@@ -25200,15 +24713,8 @@
   },
   "external": "https://nifs.go.kr/openApi/actionOpenapiInfoList.do?contentsCd=06",
   "link_pk": "15157290",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "http://blog.naver.com/openapi/share",
-    "https://www.nifs.go.kr/OpenAPI_json",
-    "https://www.nifs.go.kr/OpenAPI_xml"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "ext_err": "The read operation timed out",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059974",
@@ -25249,7 +24755,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059975",
@@ -25416,7 +24922,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15086334",
@@ -25442,7 +24948,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/xportSftyVioltStus.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15078057",
@@ -25789,7 +25295,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15095484",
@@ -25832,57 +25338,11 @@
     "year"
    ]
   },
+  "detail_err": "Remote end closed connection without response",
   "spec": {
    "host": "apis.data.go.kr",
    "scheme": "https",
    "ops": [
-    {
-     "path": "/1390802/AgriWeather/WeatherObsrInfo/ClmtPrdv/getWeatherClimateRiceSpotList",
-     "sum": "농업기상 관측지점별 기후생산력지수(벼) 정보 조회",
-     "params": [
-      {
-       "name": "serviceKey",
-       "req": false,
-       "desc": "인증키",
-       "sample": "인증키"
-      },
-      {
-       "name": "obsr_Spot_Code",
-       "req": false,
-       "desc": "관측지점 코드",
-       "sample": "245832A001"
-      },
-      {
-       "name": "start_Year",
-       "req": false,
-       "desc": "관측 시작년도",
-       "sample": "2011"
-      },
-      {
-       "name": "end_Year",
-       "req": false,
-       "desc": "관측 종료년도",
-       "sample": "2018"
-      },
-      {
-       "name": "date",
-       "req": false,
-       "desc": "출수일자",
-       "sample": "0901"
-      }
-     ],
-     "props": {
-      "result_Code": "결과 코드",
-      "result_Msg": "결과 메시지",
-      "items": "조회결과 목록",
-      "obsr_Spot_Code": "관측지점 코드",
-      "obsr_Spot_Nm": "관측지점 명",
-      "item": "조회결과",
-      "year": "년도",
-      "climate_Rice_Temp": "기후생산력지수(벼)"
-     },
-     "full": "https://apis.data.go.kr/1390802/AgriWeather/WeatherObsrInfo/ClmtPrdv/getWeatherClimateRiceSpotList"
-    },
     {
      "path": "/1390802/AgriWeather/WeatherObsrInfo/ClmtPrdv/getWeatherClimateRiceList",
      "sum": "농업기상 관측지대별 기후생산력지수(벼) 정보 조회",
@@ -25933,7 +25393,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15002220",
@@ -25959,7 +25419,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20200929000000000606_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102820",
@@ -25985,7 +25445,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220621000000000617_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15041765",
@@ -26011,7 +25471,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/stkrsPractialTech.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15121331",
@@ -26026,8 +25486,13 @@
    "urls": [],
    "names": []
   },
-  "link_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
-  "fetched": "2026-12-19"
+  "external": "https://www.smartfarmkorea.net/openApi/openApiList.do?menuId=M11040306",
+  "link_pk": "15121331",
+  "ext_hint": {
+   "grids": [],
+   "apis": []
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080748",
@@ -26053,7 +25518,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20200929000000000606_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3055319",
@@ -26079,7 +25544,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20170111000000000491_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15115478",
@@ -26139,8 +25604,7 @@
     }
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080587",
@@ -26166,7 +25630,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161206000000000388_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15079706",
@@ -26192,7 +25656,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141225000000000154_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15103485",
@@ -26236,7 +25700,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15130774",
@@ -26296,7 +25760,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080629",
@@ -26322,8 +25786,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141225000000000157_1/1/5"
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080744",
@@ -26338,18 +25801,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20161206000000000640&service_ty=O",
-  "link_pk": "15080744",
-  "ext_hint": {
-   "grids": [
-    "Grid_20161206000000000391_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20161206000000000391_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161206000000000391_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15104788",
@@ -26398,7 +25851,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15131208",
@@ -26433,7 +25886,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101223",
@@ -26448,18 +25901,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20141014000000000093",
-  "link_pk": "15101223",
-  "ext_hint": {
-   "grids": [
-    "Grid_20141119000000000079_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20141119000000000079_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141119000000000079_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080607",
@@ -26485,7 +25928,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141225000000000155_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080606",
@@ -26500,18 +25943,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20141015000000000217&service_ty=O",
-  "link_pk": "15080606",
-  "ext_hint": {
-   "grids": [
-    "Grid_20141225000000000153_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20141225000000000153_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141225000000000153_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15147274",
@@ -26571,7 +26004,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15141807",
@@ -26617,7 +26050,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059276",
@@ -26635,7 +26068,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=BV286D8X50PW92877VZ6609746&infSeq=3&order=&loc=&searchWord=%EA%B0%80%EC%B6%95+%EC%9D%B8%EA%B3%B5+%EC%88%98%EC%A0%95%EC%86%8C%EC%97%85%EC%B2%B4+%ED%98%84%ED%99%A9",
   "link_pk": "15059276",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057383",
@@ -26653,7 +26086,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=MTY6RXZA08P57M4P933K11972455&infSeq=3&order=&loc=&searchWord=%ED%8F%90%EC%82%AC%EA%B0%80%EC%B6%95+%EC%B2%98%EB%A6%AC%EC%9E%A5%EB%B9%84+%EC%A7%80%EC%9B%90+%EC%A7%91%EA%B3%84+%ED%98%84%ED%99%A9",
   "link_pk": "15057383",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15160264",
@@ -26904,7 +26337,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058391",
@@ -26922,7 +26355,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&sortColumn=&sortDirection=&infId=RJ7EXMQFTWT17XT92ROS21858798&infSeq=3",
   "link_pk": "15058391",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3055324",
@@ -26948,7 +26381,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141119000000000061_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15165612",
@@ -26969,7 +26402,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15086459",
@@ -26984,18 +26417,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.nongsaro.go.kr/portal/ps/psn/psnj/openApiLst.ps?menuId=PS65428&pageIndex=1&pageSize=&sLclasCode=&sText=%EB%86%8D%EA%B8%B0%EA%B3%84+%EC%95%88%EC%A0%84%EC%9D%B4%EC%9A%A9+%EC%A7%80%EC%B9%A8",
-  "link_pk": "15086459",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "http://api.nongsaro.go.kr/sample/ajax/machineSafety/machineSafety.html",
-    "http://blog.naver.com/openapi/share",
-    "http://www.nongsaro.go.kr/portal/ps/psn/psnj/OpenApiLst.ps",
-    "https://www.nongsaro.go.kr/portal/apiManual/machineSafety.zip"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15124613",
@@ -27032,7 +26455,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15033044",
@@ -27047,14 +26470,8 @@
    "urls": [],
    "names": []
   },
-  "external": "http://data.gm.go.kr/portal/data/service/selectServicePage.do?infId=S4ZSXRK5HS991J63G19332",
-  "link_pk": "15033044",
-  "ext_hint": {
-   "grids": [],
-   "apis": []
-  },
-  "fetched": "2026-12-13",
-  "err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15062450",
@@ -27146,7 +26563,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15124970",
@@ -27307,7 +26724,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15111416",
@@ -27350,8 +26767,7 @@
     }
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15111417",
@@ -27398,7 +26814,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15111418",
@@ -27445,7 +26861,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075883",
@@ -27510,7 +26926,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15122361",
@@ -27566,7 +26982,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15040631",
@@ -27605,6 +27021,7 @@
     "resultTitle"
    ]
   },
+  "detail_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
   "spec": {
    "host": "apis.data.go.kr",
    "scheme": "https",
@@ -27629,53 +27046,6 @@
       "publishOrg": "컨텐츠 출처기관"
      },
      "full": "https://apis.data.go.kr/1390804/Nihhs_Extract/selectExtractInfo"
-    },
-    {
-     "path": "/1390804/Nihhs_Extract/selectExtractList",
-     "sum": "추출물목록",
-     "params": [
-      {
-       "name": "ServiceKey",
-       "req": true,
-       "desc": "서비스키",
-       "sample": "-"
-      },
-      {
-       "name": "searchType",
-       "req": true,
-       "desc": "검색 구분",
-       "sample": "1"
-      },
-      {
-       "name": "searchWord",
-       "req": true,
-       "desc": "검색어",
-       "sample": "흰말채나무"
-      },
-      {
-       "name": "currentPage",
-       "req": true,
-       "desc": "선택페이지",
-       "sample": "1"
-      }
-     ],
-     "props": {
-      "resultCode": "결과코드",
-      "resultMsg": "결과메시지",
-      "resultTitle": "API 명",
-      "pageIndex": "현재페이지",
-      "resultCnt": "목록수",
-      "contentId": "게시글 INDEX",
-      "bCropNm": "식물명",
-      "bDepartNm": "분과",
-      "bSectionNm": "사용부위",
-      "bGarherLoc": "채집장소",
-      "dType1": "추출조건",
-      "bGarherDate": "채취시기",
-      "originUrl": "원 게시글 URL",
-      "publishOrg": "컨텐츠 출처기관"
-     },
-     "full": "https://apis.data.go.kr/1390804/Nihhs_Extract/selectExtractList"
     },
     {
      "path": "/1390804/Nihhs_Extract/selectExtractType",
@@ -27704,7 +27074,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15078191",
@@ -27731,7 +27101,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15126216",
@@ -27774,7 +27144,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15097884",
@@ -27801,7 +27172,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15133582",
@@ -27835,7 +27206,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15111813",
@@ -27862,7 +27233,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15130186",
@@ -27885,7 +27256,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/fishCrrnSttsByRgstCmpnApi.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142453",
@@ -27908,7 +27279,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getLocationHistoryNoSearch.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142450",
@@ -27931,7 +27302,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getAreaHistoryNoSearch.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142449",
@@ -27954,7 +27325,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getGoodsHistoryNoSearch.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142463",
@@ -27977,8 +27348,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getShipmentDetailInfoSearch.do"
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142461",
@@ -28001,7 +27371,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getProductDetailInfoSearch.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142294",
@@ -28016,8 +27386,8 @@
    "urls": [],
    "names": []
   },
-  "link_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142457",
@@ -28040,7 +27410,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getGoodsInfoListSearch.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15130260",
@@ -28063,7 +27433,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/saltLlrgdsInfrmApi.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142462",
@@ -28078,15 +27448,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.nfqs.go.kr/hpmg/api/actionApiDetail.do?apiCd=039",
-  "link_pk": "15142462",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "https://www.nfqs.go.kr/hpmg/front/api/getShipmentInfoListSearch.do"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142455",
@@ -28109,7 +27472,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/getJoinCompanyListSearch.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15130261",
@@ -28124,8 +27487,15 @@
    "urls": [],
    "names": []
   },
-  "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "external": "https://www.nfqs.go.kr/hpmg/api/actionApiDetail.do?apiCd=020",
+  "link_pk": "15130261",
+  "ext_hint": {
+   "grids": [],
+   "apis": [
+    "https://www.nfqs.go.kr/hpmg/front/api/saltLrgprPrdctApi.do"
+   ]
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15130262",
@@ -28140,8 +27510,15 @@
    "urls": [],
    "names": []
   },
-  "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "external": "https://www.nfqs.go.kr/hpmg/api/actionApiDetail.do?apiCd=021",
+  "link_pk": "15130262",
+  "ext_hint": {
+   "grids": [],
+   "apis": [
+    "https://www.nfqs.go.kr/hpmg/front/api/saltLrgprShpmnApi.do"
+   ]
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15116927",
@@ -28156,15 +27533,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.nfqs.go.kr/hpmg/api/actionApiDetail.do?apiCd=015",
-  "link_pk": "15116927",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "https://www.nfqs.go.kr/hpmg/front/api/getSaltPublicData.do"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15130190",
@@ -28187,7 +27557,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/fishHwToDstnAqtcPrdcApi.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076005",
@@ -28208,7 +27578,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15141815",
@@ -28253,7 +27623,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076053",
@@ -28274,7 +27644,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109064",
@@ -28300,7 +27670,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220824000000000644_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15139765",
@@ -28321,7 +27691,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15135915",
@@ -28336,13 +27706,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://smartfarmkorea.net/openApi/openApiList.do?menuId=M1104030101",
-  "link_pk": "15135915",
-  "ext_hint": {
-   "grids": [],
-   "apis": []
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15062847",
@@ -28414,85 +27779,8 @@
     "totalCount"
    ]
   },
-  "spec": {
-   "host": "apis.data.go.kr",
-   "scheme": "https",
-   "ops": [
-    {
-     "path": "/6480000/gyeongnamfishingboat/gyeongnamfishingboatlist",
-     "sum": "경상남도 어선현황",
-     "params": [
-      {
-       "name": "ServiceKey",
-       "req": false,
-       "desc": "서비스키",
-       "sample": "-"
-      },
-      {
-       "name": "pageNo",
-       "req": false,
-       "desc": "페이지 번호",
-       "sample": "1"
-      },
-      {
-       "name": "numOfRows",
-       "req": false,
-       "desc": "한 페이지 결과 수",
-       "sample": "10"
-      },
-      {
-       "name": "resultType",
-       "req": false,
-       "desc": "JSON방식 호출",
-       "sample": "json"
-      }
-     ],
-     "props": {
-      "resultCode": "결과코드",
-      "resultMsg": "결과메시지",
-      "numOfRows": "한 페이지 결과 수",
-      "pageNo": "페이지 번호",
-      "totalCount": "전체 결과 수",
-      "signguNm": "행정구역(시군)별(1)",
-      "motor2010Cnt": "2010 동력선 척수 (척)",
-      "motor2010Wgt": "2010 동력선 톤수 (톤)",
-      "nomotor2010Cnt": "2010 무동력선 척수 (척)",
-      "nomotor2010Wgt": "2010 무동력선 톤수 (톤)",
-      "motor2011Cnt": "2011 동력선 척수 (척)",
-      "motor2011Wgt": "2011 동력선 톤수 (톤)",
-      "nomotor2011Cnt": "2011 무동력선 척수 (척)",
-      "nomotor2011Wgt": "2011 무동력선 톤수 (톤)",
-      "motor2012Cnt": "2012 동력선 척수 (척)",
-      "motor2012Wgt": "2012 동력선 톤수 (톤)",
-      "nomotor2012Cnt": "2012 무동력선 척수 (척)",
-      "nomotor2012Wgt": "2012 무동력선 톤수 (톤)",
-      "motor2013Cnt": "2013 동력선 척수 (척)",
-      "motor2013Wgt": "2013 동력선 톤수 (톤)",
-      "nomotor2013Cnt": "2013 무동력선 척수 (척)",
-      "nomotor2013Wgt": "2013 무동력선 톤수 (톤)",
-      "motor2014Cnt": "2014 동력선 척수 (척)",
-      "motor2014Wgt": "2014 동력선 톤수 (톤)",
-      "nomotor2014Cnt": "2014 무동력선 척수 (척)",
-      "nomotor2014Wgt": "2014 무동력선 톤수 (톤)",
-      "motor2015Cnt": "2015 동력선 척수 (척)",
-      "motor2015Wgt": "2015 동력선 톤수 (톤)",
-      "nomotor2015Cnt": "2015 무동력선 척수 (척)",
-      "nomotor2015Wgt": "2015 무동력선 톤수 (톤)",
-      "motor2016Cnt": "2016 동력선 척수 (척)",
-      "motor2016Wgt": "2016 동력선 톤수 (톤)",
-      "nomotor2016Cnt": "2016 무동력선 척수 (척)",
-      "nomotor2016Wgt": "2016 무동력선 톤수 (톤)",
-      "motor2017Cnt": "2017 동력선 척수 (척)",
-      "motor2017Wgt": "2017 동력선 톤수 (톤)",
-      "nomotor2017Cnt": "2017 무동력선 척수 (척)",
-      "nomotor2017Wgt": "2017 무동력선 톤수 (톤)"
-     },
-     "full": "https://apis.data.go.kr/6480000/gyeongnamfishingboat/gyeongnamfishingboatlist"
-    }
-   ],
-   "from": "detail"
-  },
-  "fetched": "2026-12-19"
+  "detail_err": "503 <!DOCTYPE HTML PUBLIC \"-//IETF//DTD HTML 2.0//EN\">\n<html><head>\n<title>503 Service Unavailable</title>\n</head><body>\n<h1>Service Unavailable</h1>\n<p>The server is temporarily unable to service your\nre",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15135912",
@@ -28540,7 +27828,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20220826000000000645_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15153184",
@@ -28561,7 +27849,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058130",
@@ -28579,7 +27867,8 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=9P55ZX3B7W49W4F65G8G844940&infSeq=3&order=&loc=&searchWord=%EC%96%B4%EC%84%A0+%EC%A7%91%EA%B3%84+%ED%98%84%ED%99%A9",
   "link_pk": "15058130",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15144225",
@@ -28633,7 +27922,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156040",
@@ -28669,7 +27958,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15034081",
@@ -28800,7 +28089,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15153185",
@@ -28821,7 +28110,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15004517",
@@ -28842,7 +28131,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109105",
@@ -28860,7 +28149,7 @@
   "external": "https://www.atfis.or.kr/home/openapi.do?act=detail&oaurId=5",
   "link_pk": "15109105",
   "ext_err": "HTTP Error 400: Bad Request",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15095736",
@@ -28881,7 +28170,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102241",
@@ -28907,7 +28196,7 @@
     "http://psis.rda.go.kr/openApi/service.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15041700",
@@ -28933,7 +28222,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/orgnicTchBook.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15015158",
@@ -28948,19 +28237,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.nongsaro.go.kr/portal/ps/psn/psnj/openApiLst.ps?menuId=PS65428&pageIndex=1&pageSize=&sLclasCode=&sText=%EB%B3%91%ED%95%B4%EC%B6%A9%EB%B0%9C%EC%83%9D%EC%A0%95%EB%B3%B4",
-  "link_pk": "15015158",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "http://api.nongsaro.go.kr/sample/ajax/dbyhsCccrrncInfo/dbyhsCccrrncInfo.html",
-    "http://api.nongsaro.go.kr/sample/rest/dbyhsCccrrncInfo/dbyhsCccrrncInfo.jsp",
-    "http://blog.naver.com/openapi/share",
-    "http://www.nongsaro.go.kr/portal/ps/psn/psnj/OpenApiLst.ps",
-    "https://www.nongsaro.go.kr/portal/apiManual/dbyhsCccrrncInfo.zip"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15062855",
@@ -29068,7 +28346,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058192",
@@ -29091,7 +28369,7 @@
     "http://ncpms.rda.go.kr/npmsAPI/service"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3060743",
@@ -29117,7 +28395,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/cropEbook.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059306",
@@ -29132,21 +28410,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.nongsaro.go.kr/portal/ps/psn/psnj/openApiLst.ps?menuId=PS65428&pageIndex=1&pageSize=&sLclasCode=&sText=%EB%86%8D%EC%95%BD%EC%95%88%EC%A0%84%EC%82%AC%EC%9A%A9%EC%A7%80%EC%B9%A8",
-  "link_pk": "15059306",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "http://api.nongsaro.go.kr/sample/ajax/agchmSafeManual/agchmSafeManual.html",
-    "http://api.nongsaro.go.kr/sample/ajax/agchmSafeUseManualSearch/agchmSafeUseManualSearch.html",
-    "http://api.nongsaro.go.kr/sample/rest/agchmSafeManual/agchmSafeManual.jsp",
-    "http://blog.naver.com/openapi/share",
-    "http://www.nongsaro.go.kr/portal/ps/psn/psnj/OpenApiLst.ps",
-    "https://www.nongsaro.go.kr/portal/apiManual/agchmSafeManual.zip",
-    "https://www.nongsaro.go.kr/portal/apiManual/agchmSafeUseManualSearch.zip"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057614",
@@ -29164,7 +28429,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?infId=9BHXN16CV4BX1TWGK7V629074929&infSeq=2",
   "link_pk": "15057614",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076050",
@@ -29185,7 +28450,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076027",
@@ -29200,13 +28465,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.garak.co.kr/homepage/M0000258/publicdata/selectPageListPublicData.do?publicDataRealmSn=34",
-  "link_pk": "15076027",
-  "ext_hint": {
-   "grids": [],
-   "apis": []
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15083709",
@@ -29281,7 +28541,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15022797",
@@ -29304,7 +28564,7 @@
     "https://datacookchatbot.com/api/chat/stream"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059966",
@@ -29360,78 +28620,8 @@
     "xml"
    ]
   },
-  "spec": {
-   "host": "apis.data.go.kr",
-   "scheme": "https",
-   "ops": [
-    {
-     "path": "/B553931/service/OceansNemoInfoService1/getOceansNemoInfo1",
-     "sum": "해양환경측정망 정점조회 서비스",
-     "params": [
-      {
-       "name": "ServiceKey",
-       "req": false,
-       "desc": "인증키",
-       "sample": "인증키 (URL- Encode)"
-      },
-      {
-       "name": "pageNo",
-       "req": false,
-       "desc": "페이지 번호",
-       "sample": "1"
-      },
-      {
-       "name": "numOfRows",
-       "req": false,
-       "desc": "목록건수",
-       "sample": "10"
-      },
-      {
-       "name": "resultType",
-       "req": false,
-       "desc": "결과형식",
-       "sample": "xml"
-      },
-      {
-       "name": "ECLGY_ZONE_AREA_NM",
-       "req": false,
-       "desc": "생태구명",
-       "sample": "서해"
-      },
-      {
-       "name": "STNPNT_KOREAN_NM",
-       "req": false,
-       "desc": "정점명",
-       "sample": "인천"
-      }
-     ],
-     "props": {
-      "numOfRows": "한 페이지 결과 수",
-      "pageNo": "페이지 수",
-      "totalCount": "데이터 총 개수",
-      "resultCode": "결과코드",
-      "resultMsg": "결과메시지",
-      "num": "일련번호",
-      "stnpntCode": "정점코드",
-      "stnpntKoreanNm": "정점명",
-      "oceanCode": "바다코드",
-      "oceanNm": "바다명",
-      "obsrIemKnd": "관측항목종류",
-      "obsrIemNm": "관측항목명",
-      "newSareaCode": "신규해역코드",
-      "newObsrIemKnd": "신규관측항목종류",
-      "eclgyZoneAreaCode": "생태구지역코드",
-      "eclgyZoneAreaNm": "생태구지역명",
-      "rm": "비고",
-      "lon": "경도",
-      "lat": "위도"
-     },
-     "full": "https://apis.data.go.kr/B553931/service/OceansNemoInfoService1/getOceansNemoInfo1"
-    }
-   ],
-   "from": "detail"
-  },
-  "fetched": "2026-12-19"
+  "detail_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15059969",
@@ -29548,7 +28738,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15077031",
@@ -29564,7 +28754,8 @@
    "names": []
   },
   "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15102034",
@@ -29603,7 +28794,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15062920",
@@ -29644,7 +28835,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15098510",
@@ -29754,7 +28945,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15041703",
@@ -29769,8 +28960,18 @@
    "urls": [],
    "names": []
   },
-  "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "external": "https://www.nongsaro.go.kr/portal/ps/psn/psnj/openApiLst.ps?menuId=PS65428&pageIndex=1&pageSize=&sLclasCode=&sText=%EC%B6%95%EC%82%B0%EB%B6%84%EB%87%A8+%EC%B2%98%EB%A6%AC%EC%8B%9C%EC%84%A4%EC%97%85%EC%B2%B4",
+  "link_pk": "15041703",
+  "ext_hint": {
+   "grids": [],
+   "apis": [
+    "http://api.nongsaro.go.kr/sample/ajax/processFcltyEntrps/processFcltyEntrps.html",
+    "http://blog.naver.com/openapi/share",
+    "http://www.nongsaro.go.kr/portal/ps/psn/psnj/OpenApiLst.ps",
+    "https://www.nongsaro.go.kr/portal/apiManual/processFcltyEntrps.zip"
+   ]
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102078",
@@ -29813,8 +29014,7 @@
     }
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101734",
@@ -29840,7 +29040,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20141222000000000136_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101562",
@@ -29861,7 +29061,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3055108",
@@ -29887,7 +29087,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20170111000000000490_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102557",
@@ -29937,7 +29137,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080635",
@@ -29952,18 +29152,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://data.mafra.go.kr/opendata/data/indexOpenDataDetail.do?data_id=20151027000000000490&service_ty=O",
-  "link_pk": "15080635",
-  "ext_hint": {
-   "grids": [
-    "Grid_20151027000000000244_1"
-   ],
-   "apis": [
-    "http://211.237.50.150:7080/openapi/sample/xls/Grid_20151027000000000244_1/1/5",
-    "http://211.237.50.150:7080/openapi/sample/xml/Grid_20151027000000000244_1/1/5"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "HTTP Error 503: Service Unavailable",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080746",
@@ -29989,7 +29179,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20161206000000000393_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15038287",
@@ -30013,7 +29203,7 @@
     "https://www.data.go.kr/data/15154842/openapi.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15165566",
@@ -30034,7 +29224,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15165570",
@@ -30055,7 +29245,8 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15157795",
@@ -30091,8 +29282,7 @@
     }
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15062459",
@@ -30128,7 +29318,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15124978",
@@ -30223,7 +29413,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15087173",
@@ -30249,7 +29439,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/ltrtreInfo.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15041771",
@@ -30275,7 +29465,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/directDelng.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15038293",
@@ -30299,7 +29489,7 @@
     "https://www.data.go.kr/data/15154984/openapi.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15032822",
@@ -30314,14 +29504,8 @@
    "urls": [],
    "names": []
   },
-  "external": "http://data.gm.go.kr/portal/data/service/selectServicePage.do?infId=3R2HI79OAE119ZO4350226",
-  "link_pk": "15032822",
-  "ext_hint": {
-   "grids": [],
-   "apis": []
-  },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15032820",
@@ -30342,7 +29526,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15032821",
@@ -30363,7 +29547,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15118113",
@@ -30405,7 +29589,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15074319",
@@ -30432,7 +29616,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15111981",
@@ -30469,7 +29653,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076022",
@@ -30490,8 +29674,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076023",
@@ -30512,7 +29695,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15141813",
@@ -30566,7 +29749,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "HTTP Error 503: Service Unavailable"
  },
  {
   "id": "15102970",
@@ -30640,7 +29824,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15135894",
@@ -30661,7 +29845,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15135919",
@@ -30676,13 +29860,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://smartfarmkorea.net/openApi/openApiList.do?menuId=M11040306",
-  "link_pk": "15135919",
-  "ext_hint": {
-   "grids": [],
-   "apis": []
-  },
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15153251",
@@ -30703,7 +29882,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109848",
@@ -30745,7 +29924,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15164362",
@@ -30786,7 +29965,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064972",
@@ -30813,7 +29992,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058695",
@@ -30831,7 +30010,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=6GXT8558R3S0M75HG3BO1427215&infSeq=2&order=&loc=&searchWord=%EC%88%98%EC%82%B0%EB%AC%BC+%EC%95%88%EC%A0%84%EC%84%B1+%EA%B2%80%EC%82%AC%EA%B2%B0%EA%B3%BC+%ED%98%84%ED%99%A9",
   "link_pk": "15058695",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057270",
@@ -30852,7 +30031,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15132779",
@@ -30886,7 +30065,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142090",
@@ -30952,7 +30131,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15157819",
@@ -30986,7 +30165,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3060748",
@@ -31013,7 +30192,8 @@
     "https://www.nongsaro.go.kr/portal/apiManual/farmPrdtIncome.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15095739",
@@ -31034,7 +30214,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15144647",
@@ -31099,7 +30279,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15042594",
@@ -31195,7 +30375,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15063096",
@@ -31307,7 +30487,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15086337",
@@ -31333,7 +30513,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/monthFarmTech.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101372",
@@ -31359,7 +30539,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/ntcnqFchAppn.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075889",
@@ -31439,7 +30619,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101370",
@@ -31465,7 +30645,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/frtlzrQltinsp.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15126500",
@@ -31488,7 +30668,7 @@
     "http://opendata.anyang.go.kr:8082/openApi/3830000/getFrtlzrPrdctnTpblzRegSttus"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101365",
@@ -31514,8 +30694,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/agchmQltinsp.zip"
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15133586",
@@ -31548,7 +30727,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15128503",
@@ -31572,7 +30751,7 @@
     "https://www.seogu.go.kr/seoguAPI/3660000/"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15151027",
@@ -31606,7 +30785,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15086493",
@@ -31632,7 +30812,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/farmMachineDecision.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064141",
@@ -31658,8 +30838,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/farmSafeGoods.zip"
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15083586",
@@ -31685,7 +30864,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/machineVod.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15096031",
@@ -31766,7 +30945,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15002002",
@@ -31855,7 +31034,8 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15057713",
@@ -31872,8 +31052,8 @@
   },
   "external": "http://www.vworld.kr/dev/v4dv_2ddataguide2_s002.do?svcIde=agrixue102",
   "link_pk": "15057713",
-  "ext_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "ext_err": "HTTP Error 502: Bad Gateway",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101371",
@@ -31899,7 +31079,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/agriAccident.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15159988",
@@ -31956,7 +31136,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075998",
@@ -31977,7 +31157,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076054",
@@ -31998,7 +31178,8 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>"
  },
  {
   "id": "15076055",
@@ -32019,7 +31200,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076036",
@@ -32034,8 +31215,8 @@
    "urls": [],
    "names": []
   },
-  "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "link_err": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076044",
@@ -32056,7 +31237,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076048",
@@ -32077,7 +31258,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15120298",
@@ -32092,8 +31273,13 @@
    "urls": [],
    "names": []
   },
-  "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "external": "https://www.garak.co.kr/homepage/M0000258/publicdata/selectPageListPublicData.do?publicDataRealmSn=29",
+  "link_pk": "15120298",
+  "ext_hint": {
+   "grids": [],
+   "apis": []
+  },
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064159",
@@ -32119,7 +31305,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/farmTechPolicyData.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15110880",
@@ -32153,7 +31339,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15144182",
@@ -32188,7 +31374,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15083593",
@@ -32214,7 +31400,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/evrfrndFarmng.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101394",
@@ -32240,7 +31426,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/orgnicFarmng.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15096607",
@@ -32264,7 +31450,7 @@
     "https://www.safetyreport.go.kr/api"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058706",
@@ -32282,8 +31468,7 @@
   "external": "http://www.vworld.kr/dev/v4dv_2ddataguide2_s002.do?svcIde=weissitemd",
   "link_pk": "15058706",
   "ext_err": "Remote end closed connection without response",
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15032747",
@@ -32304,7 +31489,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15095554",
@@ -32541,7 +31726,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057668",
@@ -32559,7 +31744,7 @@
   "external": "https://www.vworld.kr/dev/v4dv_2ddataguide2_s002.do?svcIde=gimsscs",
   "link_pk": "15057668",
   "ext_err": "HTTP Error 502: Bad Gateway",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057789",
@@ -32577,7 +31762,7 @@
   "external": "https://www.vworld.kr/dev/v4dv_wmsguide2_s001.do",
   "link_pk": "15057789",
   "ext_err": "HTTP Error 502: Bad Gateway",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101051",
@@ -32601,7 +31786,8 @@
     "https://www.nie-ecobank.kr/ecoapi/"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15101312",
@@ -32616,16 +31802,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.nie-ecobank.kr/data/api/introduceOpenAPI.do",
-  "link_pk": "15101312",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "https://api.vworld.kr/req/wmts/1.0.0",
-    "https://www.nie-ecobank.kr/ecoapi/"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "HTTP Error 503: Service Unavailable",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101313",
@@ -32649,7 +31827,7 @@
     "https://www.nie-ecobank.kr/ecoapi/"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101299",
@@ -32673,7 +31851,7 @@
     "https://www.nie-ecobank.kr/ecoapi/"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15086547",
@@ -32699,7 +31877,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/insectSampleSrch.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064166",
@@ -32725,7 +31903,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/insectMkerInfo.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15087170",
@@ -32751,7 +31929,8 @@
     "https://www.nongsaro.go.kr/portal/apiManual/clgruppEcnmyInsectSrch.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15143483",
@@ -32897,7 +32076,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142775",
@@ -32970,7 +32149,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15167890",
@@ -33011,7 +32190,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15062558",
@@ -33046,7 +32225,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15028144",
@@ -33150,7 +32329,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15032750",
@@ -33171,7 +32350,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15028142",
@@ -33276,7 +32455,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15028138",
@@ -33382,7 +32561,8 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15058685",
@@ -33409,7 +32589,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15083646",
@@ -33436,7 +32616,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15028140",
@@ -33476,7 +32656,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064831",
@@ -33503,7 +32683,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15064787",
@@ -33529,7 +32709,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15032818",
@@ -33550,7 +32730,8 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15032819",
@@ -33571,7 +32752,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057637",
@@ -33586,10 +32767,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=ZP00NKB44H9ZJXUSY11Z11622002&infSeq=2&order=&loc=&searchWord=%EC%B6%95%EC%82%B0%EB%AC%BC+%EB%AF%B8%EC%83%9D%EB%AC%BC+%EA%B2%80%EC%82%AC%EA%B2%B0%EA%B3%BC+%ED%98%84%ED%99%A9",
-  "link_pk": "15057637",
-  "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "link_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15124612",
@@ -33624,7 +32803,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15095544",
@@ -33651,7 +32830,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15090431",
@@ -33758,7 +32937,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15154861",
@@ -33857,7 +33036,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15154851",
@@ -33956,7 +33135,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15107365",
@@ -33994,7 +33173,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15105522",
@@ -34032,7 +33211,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058808",
@@ -34050,7 +33229,7 @@
   "external": "http://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=Y233E3G2O6W487G1RBN81652818&infSeq=3&order=&loc=&searchWord=%EC%88%98%EC%82%B0%EC%9E%90%EC%9B%90+%EB%B3%B4%ED%98%B8%EA%B5%AC%EC%97%AD+%EA%B4%80%EB%A6%AC+%ED%98%84%ED%99%A9",
   "link_pk": "15058808",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15102996",
@@ -34106,7 +33285,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15015139",
@@ -34132,7 +33311,7 @@
     "http://211.237.50.150:7080/openapi/sample/xml/Grid_20160201000000000345_1/1/5"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15109842",
@@ -34179,7 +33358,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15159890",
@@ -34212,7 +33391,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15081274",
@@ -34228,7 +33407,8 @@
    "names": []
   },
   "link_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15115751",
@@ -34251,7 +33431,7 @@
     "https://www.nfqs.go.kr/hpmg/front/api/radioactivityDailyRslt.do"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15133140",
@@ -34303,7 +33483,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15113321",
@@ -34346,7 +33526,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15062922",
@@ -34460,7 +33640,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15111807",
@@ -34487,7 +33667,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15143614",
@@ -34662,7 +33842,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15027426",
@@ -34689,7 +33869,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/frmhsTasteHos.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15160056",
@@ -34744,7 +33924,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "<urlopen error _ssl.c:994: The handshake operation timed out>"
  },
  {
   "id": "15109835",
@@ -34783,7 +33964,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15111829",
@@ -34810,7 +33991,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3061376",
@@ -34855,7 +34036,6 @@
     "year"
    ]
   },
-  "detail_err": "Remote end closed connection without response",
   "spec": {
    "host": "apis.data.go.kr",
    "scheme": "https",
@@ -34936,6 +34116,74 @@
       "sido_p_area_od": "시도별 면적순위"
      },
      "full": "https://apis.data.go.kr/1390804/Nihhs_Fruit_Area3/ctlArea"
+    },
+    {
+     "path": "/1390804/Nihhs_Fruit_Area3/ctlAreaImg",
+     "sum": "과수재배면적 이미지 정보 조회",
+     "params": [
+      {
+       "name": "servicekey",
+       "req": true,
+       "desc": "서비스키",
+       "sample": "-"
+      },
+      {
+       "name": "pageNo",
+       "req": true,
+       "desc": "페이지 번호",
+       "sample": "1"
+      },
+      {
+       "name": "numOfRows",
+       "req": true,
+       "desc": "한 페이지 결과 수",
+       "sample": "10"
+      },
+      {
+       "name": "sido",
+       "req": false,
+       "desc": "시도명",
+       "sample": "전라북도"
+      },
+      {
+       "name": "year",
+       "req": false,
+       "desc": "년도",
+       "sample": "1982"
+      },
+      {
+       "name": "fs_gb",
+       "req": false,
+       "desc": "과수명",
+       "sample": "포도"
+      },
+      {
+       "name": "fs_nm",
+       "req": false,
+       "desc": "품목",
+       "sample": "만생종"
+      },
+      {
+       "name": "type_gb",
+       "req": false,
+       "desc": "구분",
+       "sample": "숙기별"
+      }
+     ],
+     "props": {
+      "SuccessYN": "성공여부",
+      "ReturnCode": "결과코드",
+      "numOfRows": "한 페이지 결과 수",
+      "pageNo": "페이지 번호",
+      "totalCount": "전체 결과 수",
+      "sido": "시도 명",
+      "year": "년도",
+      "fs_nm": "품목",
+      "fs_gb": "과수명",
+      "type_gb": "구분",
+      "img_file_eng": "파일명"
+     },
+     "full": "https://apis.data.go.kr/1390804/Nihhs_Fruit_Area3/ctlAreaImg"
     },
     {
      "path": "/1390804/Nihhs_Fruit_Area3/ctlAreaPred",
@@ -35154,7 +34402,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15142729",
@@ -35227,7 +34475,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15143501",
@@ -35340,7 +34588,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15150620",
@@ -35400,8 +34648,7 @@
     }
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15125691",
@@ -35656,7 +34903,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15156441",
@@ -35742,7 +34989,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15144105",
@@ -35772,7 +35019,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15123788",
@@ -35795,7 +35042,7 @@
     "http://ncpms.rda.go.kr/npmsAPI/service"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15075887",
@@ -36121,7 +35368,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15098287",
@@ -36231,7 +35478,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15160319",
@@ -36292,7 +35539,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15144796",
@@ -36955,8 +36202,7 @@
     }
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15000937",
@@ -37095,7 +36341,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15074323",
@@ -37122,7 +36368,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15074324",
@@ -37149,7 +36395,7 @@
     "https://www.foodsafetykorea.go.kr/WEB-INF/jsp/layout/apiLayout_new.jsp"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15133581",
@@ -37180,7 +36426,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15133580",
@@ -37217,7 +36463,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076930",
@@ -37335,7 +36581,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15110764",
@@ -37375,7 +36621,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3069087",
@@ -37483,7 +36729,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15085410",
@@ -37603,8 +36849,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15110743",
@@ -37638,7 +36883,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15110566",
@@ -37670,7 +36915,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15110724",
@@ -37712,7 +36957,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15113929",
@@ -37748,7 +36993,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15158647",
@@ -37820,7 +37065,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101988",
@@ -37846,7 +37091,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/prdlstImxprtTrend.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058006",
@@ -37864,7 +37109,7 @@
   "external": "https://www.vworld.kr/dev/v4dv_wmsguide2_s001.do",
   "link_pk": "15058006",
   "ext_err": "Remote end closed connection without response",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056928",
@@ -37882,7 +37127,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&sortColumn=&sortDirection=&infId=8M7880469YIY4864Z4L012453467&infSeq=2",
   "link_pk": "15056928",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15057304",
@@ -37899,8 +37144,8 @@
   },
   "external": "http://www.vworld.kr/dev/v4dv_2ddataguide2_s002.do?svcIde=agrixue101",
   "link_pk": "15057304",
-  "ext_err": "HTTP Error 502: Bad Gateway",
-  "fetched": "2026-12-19"
+  "ext_err": "Remote end closed connection without response",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15076056",
@@ -37921,7 +37166,7 @@
    "grids": [],
    "apis": []
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15110542",
@@ -37963,7 +37208,8 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  },
  {
   "id": "15110512",
@@ -38001,7 +37247,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15110553",
@@ -38039,7 +37285,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15110510",
@@ -38079,7 +37325,7 @@
     }
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15078771",
@@ -38178,7 +37424,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15080936",
@@ -38193,18 +37439,8 @@
    "urls": [],
    "names": []
   },
-  "external": "https://www.nongsaro.go.kr/portal/ps/psn/psnj/openApiLst.ps?menuId=PS65428&pageIndex=1&pageSize=&sLclasCode=&sText=%EC%97%AC%EC%84%B1%EB%86%8D%EC%97%85%EC%9D%B8+%EC%95%8C%EB%A6%BC%EB%A7%88%EB%8B%B9",
-  "link_pk": "15080936",
-  "ext_hint": {
-   "grids": [],
-   "apis": [
-    "http://api.nongsaro.go.kr/sample/ajax/femaleFarmerNotice/femaleFarmerNotice.html",
-    "http://blog.naver.com/openapi/share",
-    "http://www.nongsaro.go.kr/portal/ps/psn/psnj/OpenApiLst.ps",
-    "https://www.nongsaro.go.kr/portal/apiManual/femaleFarmerNotice.zip"
-   ]
-  },
-  "fetched": "2026-12-19"
+  "link_err": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)>",
+  "fetched": "2026-12-26"
  },
  {
   "id": "15056626",
@@ -38222,7 +37458,7 @@
   "external": "https://data.gg.go.kr/portal/data/service/selectServicePage.do?page=1&rows=10&sortColumn=&sortDirection=&infId=9928ZK20V6Z7YRQR311312443696&infSeq=2",
   "link_pk": "15056626",
   "ext_err": "The read operation timed out",
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "3060747",
@@ -38249,7 +37485,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/agriTechVideo.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15079537",
@@ -38388,7 +37624,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15081308",
@@ -38414,7 +37650,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/agroHealingResearchResult.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15083592",
@@ -38440,7 +37676,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/agroHealingRef.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15101448",
@@ -38466,7 +37702,7 @@
     "https://www.nongsaro.go.kr/portal/apiManual/ovseaFarmng.zip"
    ]
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15074337",
@@ -38722,7 +37958,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15108113",
@@ -38768,8 +38004,7 @@
     }
    ]
   },
-  "fetched": "2026-12-13",
-  "err": "Remote end closed connection without response"
+  "fetched": "2026-12-26"
  },
  {
   "id": "15058347",
@@ -38909,6 +38144,7 @@
    ],
    "from": "detail"
   },
-  "fetched": "2026-12-19"
+  "fetched": "2026-12-19",
+  "err": "Remote end closed connection without response"
  }
 ]
