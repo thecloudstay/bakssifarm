@@ -414,7 +414,7 @@ def build(G):
     def gap_row(x):
         dc = x.get('decomp') or {}
         dec = (f'국산 {dc["dom"]:+}% · 현지 {dc["org_local"]:+}% · 환율 {dc["fx"]:+}%' if dc and dc.get('org_local') is not None and dc.get('fx') is not None else f'도매 {dc["dom"]:+}% · 환율 {dc["fx"]:+}%' if dc and dc.get('fx') is not None else '–')
-        return (f'<tr><td><a href="#{E(x["id"])}"><b>{E(x["name"])}</b></a><div class="mini">{E(x["sector"])} · 기준 {x["n_base"]}일' + (f' · <b>{E(x["date"][5:])} 자료(새 위판 자료 대기)</b>' if x.get('stale') else '') + '</div></td><td class="num">{x["dom"]:,}</td><td class="num">{x["org_krw"]:,}</td><td class="num">{x["ratio"]:.2f}<div class="mini">평소 {x["median"]:.2f}</div></td>'
+        return (f'<tr><td><a href="#{E(x["id"])}"><b>{E(x["name"])}</b></a><div class="mini">{E(x["sector"])} · 기준 {x["n_base"]}일' + (f' · <b>{E(x["date"][5:])} 자료(새 위판 자료 대기)</b>' if x.get('stale') else '') + f'</div></td><td class="num">{x["dom"]:,}</td><td class="num">{x["org_krw"]:,}</td><td class="num">{x["ratio"]:.2f}<div class="mini">평소 {x["median"]:.2f}</div></td>'
                 f'<td class="num">{x["dev"]:+}%</td><td>{gauge(x["pct"], x["state"])}<div class="mini">백분위 {x["pct"]} · z {x["z"]:+}</div></td><td>{gstate(x["state"])}{" <b class=\"mini\">강함</b>" if x.get("strong") else ""}</td><td class="mini">{E(dec)}</td></tr>')
     def gap_strip():
         if not GOK: return ''

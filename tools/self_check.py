@@ -62,16 +62,21 @@ m['apply_top'] = sorted(([k, t, *pri(t)] for k, t in need), key=lambda x: -x[2])
 # 4) 화면: 수, 깨진 내부 연결, 빈 칸
 pages = glob.glob(os.path.join(SITE, '**', 'index.html'), recursive=True) + glob.glob(os.path.join(SITE, '*.html'))
 m['pages']['n'] = len(pages)
-broken = collections.Counter(); empty = 0
+broken = collections.Counter(); empty = 0; leak = []   # leak: 값이 안 채워지고 {x["dom"]:,} 같은 코드 글자가 그대로 나온 화면
 for p in pages:
     h = open(p, encoding='utf-8', errors='replace').read()
     for href in re.findall(r'href="(/bakssifarm/[^"#?]*)"', h):
         path = href[len('/bakssifarm/'):]
         f = os.path.join(SITE, path)
         if not (os.path.exists(f) or os.path.exists(os.path.join(f, 'index.html'))): broken[href] += 1
+    seen = re.sub(r'<(script|style)\b.*?</\1>', '', h, flags=re.S)
+    hit = re.search(r'\{[A-Za-z_]\w*(?:\[|\(|:|\.)[^{}<>\n]{0,40}\}', seen)
+    if hit: leak.append((os.path.relpath(p, SITE), hit.group(0)))
     if '열쇠가 붙으면' in h or '연동 전' in h: empty += 1
 m['pages']['broken_links'] = len(broken); m['pages']['waiting_pages'] = empty
 for href, n in broken.most_common(5): todo('높음', '깨진 연결', f'{href} ({n}곳에서 연결)', '대상 화면을 만들거나 연결을 고침')
+m['pages']['code_leak'] = len(leak)
+for f, s in leak[:5]: todo('높음', '코드 글자 노출', f'{f} 에 {s}', '화면 만드는 코드의 글 토막 앞에 f 가 빠졌는지 확인')
 # 5) 방문(분석 열쇠가 붙으면 채움)
 m['traffic'] = st.get('traffic') or None
 if not m['traffic']: todo('낮음', '측정 공백', '방문 숫자 없음(구글 분석·서치어드바이저 미연결)', '대표 키 입력 후 자동으로 채워짐')
